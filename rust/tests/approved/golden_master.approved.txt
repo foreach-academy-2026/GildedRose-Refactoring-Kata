@@ -1,0 +1,6565 @@
+-------- day 0 --------
++5 Dexterity Vest, -1, -1
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 1
++5 Dexterity Vest, -1, 2
++5 Dexterity Vest, -1, 48
++5 Dexterity Vest, -1, 49
++5 Dexterity Vest, -1, 50
++5 Dexterity Vest, -1, 51
++5 Dexterity Vest, -1, 80
++5 Dexterity Vest, 0, -1
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 1
++5 Dexterity Vest, 0, 2
++5 Dexterity Vest, 0, 48
++5 Dexterity Vest, 0, 49
++5 Dexterity Vest, 0, 50
++5 Dexterity Vest, 0, 51
++5 Dexterity Vest, 0, 80
++5 Dexterity Vest, 1, -1
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 1
++5 Dexterity Vest, 1, 2
++5 Dexterity Vest, 1, 48
++5 Dexterity Vest, 1, 49
++5 Dexterity Vest, 1, 50
++5 Dexterity Vest, 1, 51
++5 Dexterity Vest, 1, 80
++5 Dexterity Vest, 5, -1
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 1
++5 Dexterity Vest, 5, 2
++5 Dexterity Vest, 5, 48
++5 Dexterity Vest, 5, 49
++5 Dexterity Vest, 5, 50
++5 Dexterity Vest, 5, 51
++5 Dexterity Vest, 5, 80
++5 Dexterity Vest, 6, -1
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 1
++5 Dexterity Vest, 6, 2
++5 Dexterity Vest, 6, 48
++5 Dexterity Vest, 6, 49
++5 Dexterity Vest, 6, 50
++5 Dexterity Vest, 6, 51
++5 Dexterity Vest, 6, 80
++5 Dexterity Vest, 10, -1
++5 Dexterity Vest, 10, 0
++5 Dexterity Vest, 10, 1
++5 Dexterity Vest, 10, 2
++5 Dexterity Vest, 10, 48
++5 Dexterity Vest, 10, 49
++5 Dexterity Vest, 10, 50
++5 Dexterity Vest, 10, 51
++5 Dexterity Vest, 10, 80
++5 Dexterity Vest, 11, -1
++5 Dexterity Vest, 11, 0
++5 Dexterity Vest, 11, 1
++5 Dexterity Vest, 11, 2
++5 Dexterity Vest, 11, 48
++5 Dexterity Vest, 11, 49
++5 Dexterity Vest, 11, 50
++5 Dexterity Vest, 11, 51
++5 Dexterity Vest, 11, 80
++5 Dexterity Vest, 12, -1
++5 Dexterity Vest, 12, 0
++5 Dexterity Vest, 12, 1
++5 Dexterity Vest, 12, 2
++5 Dexterity Vest, 12, 48
++5 Dexterity Vest, 12, 49
++5 Dexterity Vest, 12, 50
++5 Dexterity Vest, 12, 51
++5 Dexterity Vest, 12, 80
+Aged Brie, -1, -1
+Aged Brie, -1, 0
+Aged Brie, -1, 1
+Aged Brie, -1, 2
+Aged Brie, -1, 48
+Aged Brie, -1, 49
+Aged Brie, -1, 50
+Aged Brie, -1, 51
+Aged Brie, -1, 80
+Aged Brie, 0, -1
+Aged Brie, 0, 0
+Aged Brie, 0, 1
+Aged Brie, 0, 2
+Aged Brie, 0, 48
+Aged Brie, 0, 49
+Aged Brie, 0, 50
+Aged Brie, 0, 51
+Aged Brie, 0, 80
+Aged Brie, 1, -1
+Aged Brie, 1, 0
+Aged Brie, 1, 1
+Aged Brie, 1, 2
+Aged Brie, 1, 48
+Aged Brie, 1, 49
+Aged Brie, 1, 50
+Aged Brie, 1, 51
+Aged Brie, 1, 80
+Aged Brie, 5, -1
+Aged Brie, 5, 0
+Aged Brie, 5, 1
+Aged Brie, 5, 2
+Aged Brie, 5, 48
+Aged Brie, 5, 49
+Aged Brie, 5, 50
+Aged Brie, 5, 51
+Aged Brie, 5, 80
+Aged Brie, 6, -1
+Aged Brie, 6, 0
+Aged Brie, 6, 1
+Aged Brie, 6, 2
+Aged Brie, 6, 48
+Aged Brie, 6, 49
+Aged Brie, 6, 50
+Aged Brie, 6, 51
+Aged Brie, 6, 80
+Aged Brie, 10, -1
+Aged Brie, 10, 0
+Aged Brie, 10, 1
+Aged Brie, 10, 2
+Aged Brie, 10, 48
+Aged Brie, 10, 49
+Aged Brie, 10, 50
+Aged Brie, 10, 51
+Aged Brie, 10, 80
+Aged Brie, 11, -1
+Aged Brie, 11, 0
+Aged Brie, 11, 1
+Aged Brie, 11, 2
+Aged Brie, 11, 48
+Aged Brie, 11, 49
+Aged Brie, 11, 50
+Aged Brie, 11, 51
+Aged Brie, 11, 80
+Aged Brie, 12, -1
+Aged Brie, 12, 0
+Aged Brie, 12, 1
+Aged Brie, 12, 2
+Aged Brie, 12, 48
+Aged Brie, 12, 49
+Aged Brie, 12, 50
+Aged Brie, 12, 51
+Aged Brie, 12, 80
+Backstage passes to a TAFKAL80ETC concert, -1, -1
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 1
+Backstage passes to a TAFKAL80ETC concert, -1, 2
+Backstage passes to a TAFKAL80ETC concert, -1, 48
+Backstage passes to a TAFKAL80ETC concert, -1, 49
+Backstage passes to a TAFKAL80ETC concert, -1, 50
+Backstage passes to a TAFKAL80ETC concert, -1, 51
+Backstage passes to a TAFKAL80ETC concert, -1, 80
+Backstage passes to a TAFKAL80ETC concert, 0, -1
+Backstage passes to a TAFKAL80ETC concert, 0, 0
+Backstage passes to a TAFKAL80ETC concert, 0, 1
+Backstage passes to a TAFKAL80ETC concert, 0, 2
+Backstage passes to a TAFKAL80ETC concert, 0, 48
+Backstage passes to a TAFKAL80ETC concert, 0, 49
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 51
+Backstage passes to a TAFKAL80ETC concert, 0, 80
+Backstage passes to a TAFKAL80ETC concert, 1, -1
+Backstage passes to a TAFKAL80ETC concert, 1, 0
+Backstage passes to a TAFKAL80ETC concert, 1, 1
+Backstage passes to a TAFKAL80ETC concert, 1, 2
+Backstage passes to a TAFKAL80ETC concert, 1, 48
+Backstage passes to a TAFKAL80ETC concert, 1, 49
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 51
+Backstage passes to a TAFKAL80ETC concert, 1, 80
+Backstage passes to a TAFKAL80ETC concert, 5, -1
+Backstage passes to a TAFKAL80ETC concert, 5, 0
+Backstage passes to a TAFKAL80ETC concert, 5, 1
+Backstage passes to a TAFKAL80ETC concert, 5, 2
+Backstage passes to a TAFKAL80ETC concert, 5, 48
+Backstage passes to a TAFKAL80ETC concert, 5, 49
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 51
+Backstage passes to a TAFKAL80ETC concert, 5, 80
+Backstage passes to a TAFKAL80ETC concert, 6, -1
+Backstage passes to a TAFKAL80ETC concert, 6, 0
+Backstage passes to a TAFKAL80ETC concert, 6, 1
+Backstage passes to a TAFKAL80ETC concert, 6, 2
+Backstage passes to a TAFKAL80ETC concert, 6, 48
+Backstage passes to a TAFKAL80ETC concert, 6, 49
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 51
+Backstage passes to a TAFKAL80ETC concert, 6, 80
+Backstage passes to a TAFKAL80ETC concert, 10, -1
+Backstage passes to a TAFKAL80ETC concert, 10, 0
+Backstage passes to a TAFKAL80ETC concert, 10, 1
+Backstage passes to a TAFKAL80ETC concert, 10, 2
+Backstage passes to a TAFKAL80ETC concert, 10, 48
+Backstage passes to a TAFKAL80ETC concert, 10, 49
+Backstage passes to a TAFKAL80ETC concert, 10, 50
+Backstage passes to a TAFKAL80ETC concert, 10, 51
+Backstage passes to a TAFKAL80ETC concert, 10, 80
+Backstage passes to a TAFKAL80ETC concert, 11, -1
+Backstage passes to a TAFKAL80ETC concert, 11, 0
+Backstage passes to a TAFKAL80ETC concert, 11, 1
+Backstage passes to a TAFKAL80ETC concert, 11, 2
+Backstage passes to a TAFKAL80ETC concert, 11, 48
+Backstage passes to a TAFKAL80ETC concert, 11, 49
+Backstage passes to a TAFKAL80ETC concert, 11, 50
+Backstage passes to a TAFKAL80ETC concert, 11, 51
+Backstage passes to a TAFKAL80ETC concert, 11, 80
+Backstage passes to a TAFKAL80ETC concert, 12, -1
+Backstage passes to a TAFKAL80ETC concert, 12, 0
+Backstage passes to a TAFKAL80ETC concert, 12, 1
+Backstage passes to a TAFKAL80ETC concert, 12, 2
+Backstage passes to a TAFKAL80ETC concert, 12, 48
+Backstage passes to a TAFKAL80ETC concert, 12, 49
+Backstage passes to a TAFKAL80ETC concert, 12, 50
+Backstage passes to a TAFKAL80ETC concert, 12, 51
+Backstage passes to a TAFKAL80ETC concert, 12, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -1, -1
+Sulfuras, -1, 0
+Sulfuras, -1, 1
+Sulfuras, -1, 2
+Sulfuras, -1, 48
+Sulfuras, -1, 49
+Sulfuras, -1, 50
+Sulfuras, -1, 51
+Sulfuras, -1, 80
+Sulfuras, 0, -1
+Sulfuras, 0, 0
+Sulfuras, 0, 1
+Sulfuras, 0, 2
+Sulfuras, 0, 48
+Sulfuras, 0, 49
+Sulfuras, 0, 50
+Sulfuras, 0, 51
+Sulfuras, 0, 80
+Sulfuras, 1, -1
+Sulfuras, 1, 0
+Sulfuras, 1, 1
+Sulfuras, 1, 2
+Sulfuras, 1, 48
+Sulfuras, 1, 49
+Sulfuras, 1, 50
+Sulfuras, 1, 51
+Sulfuras, 1, 80
+Sulfuras, 5, -1
+Sulfuras, 5, 0
+Sulfuras, 5, 1
+Sulfuras, 5, 2
+Sulfuras, 5, 48
+Sulfuras, 5, 49
+Sulfuras, 5, 50
+Sulfuras, 5, 51
+Sulfuras, 5, 80
+Sulfuras, 6, -1
+Sulfuras, 6, 0
+Sulfuras, 6, 1
+Sulfuras, 6, 2
+Sulfuras, 6, 48
+Sulfuras, 6, 49
+Sulfuras, 6, 50
+Sulfuras, 6, 51
+Sulfuras, 6, 80
+Sulfuras, 10, -1
+Sulfuras, 10, 0
+Sulfuras, 10, 1
+Sulfuras, 10, 2
+Sulfuras, 10, 48
+Sulfuras, 10, 49
+Sulfuras, 10, 50
+Sulfuras, 10, 51
+Sulfuras, 10, 80
+Sulfuras, 11, -1
+Sulfuras, 11, 0
+Sulfuras, 11, 1
+Sulfuras, 11, 2
+Sulfuras, 11, 48
+Sulfuras, 11, 49
+Sulfuras, 11, 50
+Sulfuras, 11, 51
+Sulfuras, 11, 80
+Sulfuras, 12, -1
+Sulfuras, 12, 0
+Sulfuras, 12, 1
+Sulfuras, 12, 2
+Sulfuras, 12, 48
+Sulfuras, 12, 49
+Sulfuras, 12, 50
+Sulfuras, 12, 51
+Sulfuras, 12, 80
+Conjured Mana Cake, -1, -1
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 1
+Conjured Mana Cake, -1, 2
+Conjured Mana Cake, -1, 48
+Conjured Mana Cake, -1, 49
+Conjured Mana Cake, -1, 50
+Conjured Mana Cake, -1, 51
+Conjured Mana Cake, -1, 80
+Conjured Mana Cake, 0, -1
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 1
+Conjured Mana Cake, 0, 2
+Conjured Mana Cake, 0, 48
+Conjured Mana Cake, 0, 49
+Conjured Mana Cake, 0, 50
+Conjured Mana Cake, 0, 51
+Conjured Mana Cake, 0, 80
+Conjured Mana Cake, 1, -1
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 1
+Conjured Mana Cake, 1, 2
+Conjured Mana Cake, 1, 48
+Conjured Mana Cake, 1, 49
+Conjured Mana Cake, 1, 50
+Conjured Mana Cake, 1, 51
+Conjured Mana Cake, 1, 80
+Conjured Mana Cake, 5, -1
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 1
+Conjured Mana Cake, 5, 2
+Conjured Mana Cake, 5, 48
+Conjured Mana Cake, 5, 49
+Conjured Mana Cake, 5, 50
+Conjured Mana Cake, 5, 51
+Conjured Mana Cake, 5, 80
+Conjured Mana Cake, 6, -1
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 1
+Conjured Mana Cake, 6, 2
+Conjured Mana Cake, 6, 48
+Conjured Mana Cake, 6, 49
+Conjured Mana Cake, 6, 50
+Conjured Mana Cake, 6, 51
+Conjured Mana Cake, 6, 80
+Conjured Mana Cake, 10, -1
+Conjured Mana Cake, 10, 0
+Conjured Mana Cake, 10, 1
+Conjured Mana Cake, 10, 2
+Conjured Mana Cake, 10, 48
+Conjured Mana Cake, 10, 49
+Conjured Mana Cake, 10, 50
+Conjured Mana Cake, 10, 51
+Conjured Mana Cake, 10, 80
+Conjured Mana Cake, 11, -1
+Conjured Mana Cake, 11, 0
+Conjured Mana Cake, 11, 1
+Conjured Mana Cake, 11, 2
+Conjured Mana Cake, 11, 48
+Conjured Mana Cake, 11, 49
+Conjured Mana Cake, 11, 50
+Conjured Mana Cake, 11, 51
+Conjured Mana Cake, 11, 80
+Conjured Mana Cake, 12, -1
+Conjured Mana Cake, 12, 0
+Conjured Mana Cake, 12, 1
+Conjured Mana Cake, 12, 2
+Conjured Mana Cake, 12, 48
+Conjured Mana Cake, 12, 49
+Conjured Mana Cake, 12, 50
+Conjured Mana Cake, 12, 51
+Conjured Mana Cake, 12, 80
+Elixir of the Mongoose, -1, -1
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 1
+Elixir of the Mongoose, -1, 2
+Elixir of the Mongoose, -1, 48
+Elixir of the Mongoose, -1, 49
+Elixir of the Mongoose, -1, 50
+Elixir of the Mongoose, -1, 51
+Elixir of the Mongoose, -1, 80
+Elixir of the Mongoose, 0, -1
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 1
+Elixir of the Mongoose, 0, 2
+Elixir of the Mongoose, 0, 48
+Elixir of the Mongoose, 0, 49
+Elixir of the Mongoose, 0, 50
+Elixir of the Mongoose, 0, 51
+Elixir of the Mongoose, 0, 80
+Elixir of the Mongoose, 1, -1
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 1
+Elixir of the Mongoose, 1, 2
+Elixir of the Mongoose, 1, 48
+Elixir of the Mongoose, 1, 49
+Elixir of the Mongoose, 1, 50
+Elixir of the Mongoose, 1, 51
+Elixir of the Mongoose, 1, 80
+Elixir of the Mongoose, 5, -1
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 1
+Elixir of the Mongoose, 5, 2
+Elixir of the Mongoose, 5, 48
+Elixir of the Mongoose, 5, 49
+Elixir of the Mongoose, 5, 50
+Elixir of the Mongoose, 5, 51
+Elixir of the Mongoose, 5, 80
+Elixir of the Mongoose, 6, -1
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 1
+Elixir of the Mongoose, 6, 2
+Elixir of the Mongoose, 6, 48
+Elixir of the Mongoose, 6, 49
+Elixir of the Mongoose, 6, 50
+Elixir of the Mongoose, 6, 51
+Elixir of the Mongoose, 6, 80
+Elixir of the Mongoose, 10, -1
+Elixir of the Mongoose, 10, 0
+Elixir of the Mongoose, 10, 1
+Elixir of the Mongoose, 10, 2
+Elixir of the Mongoose, 10, 48
+Elixir of the Mongoose, 10, 49
+Elixir of the Mongoose, 10, 50
+Elixir of the Mongoose, 10, 51
+Elixir of the Mongoose, 10, 80
+Elixir of the Mongoose, 11, -1
+Elixir of the Mongoose, 11, 0
+Elixir of the Mongoose, 11, 1
+Elixir of the Mongoose, 11, 2
+Elixir of the Mongoose, 11, 48
+Elixir of the Mongoose, 11, 49
+Elixir of the Mongoose, 11, 50
+Elixir of the Mongoose, 11, 51
+Elixir of the Mongoose, 11, 80
+Elixir of the Mongoose, 12, -1
+Elixir of the Mongoose, 12, 0
+Elixir of the Mongoose, 12, 1
+Elixir of the Mongoose, 12, 2
+Elixir of the Mongoose, 12, 48
+Elixir of the Mongoose, 12, 49
+Elixir of the Mongoose, 12, 50
+Elixir of the Mongoose, 12, 51
+Elixir of the Mongoose, 12, 80
+-------- day 1 --------
++5 Dexterity Vest, -2, -1
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 46
++5 Dexterity Vest, -2, 47
++5 Dexterity Vest, -2, 48
++5 Dexterity Vest, -2, 49
++5 Dexterity Vest, -2, 78
++5 Dexterity Vest, -1, -1
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 46
++5 Dexterity Vest, -1, 47
++5 Dexterity Vest, -1, 48
++5 Dexterity Vest, -1, 49
++5 Dexterity Vest, -1, 78
++5 Dexterity Vest, 0, -1
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 1
++5 Dexterity Vest, 0, 47
++5 Dexterity Vest, 0, 48
++5 Dexterity Vest, 0, 49
++5 Dexterity Vest, 0, 50
++5 Dexterity Vest, 0, 79
++5 Dexterity Vest, 4, -1
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 1
++5 Dexterity Vest, 4, 47
++5 Dexterity Vest, 4, 48
++5 Dexterity Vest, 4, 49
++5 Dexterity Vest, 4, 50
++5 Dexterity Vest, 4, 79
++5 Dexterity Vest, 5, -1
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 1
++5 Dexterity Vest, 5, 47
++5 Dexterity Vest, 5, 48
++5 Dexterity Vest, 5, 49
++5 Dexterity Vest, 5, 50
++5 Dexterity Vest, 5, 79
++5 Dexterity Vest, 9, -1
++5 Dexterity Vest, 9, 0
++5 Dexterity Vest, 9, 0
++5 Dexterity Vest, 9, 1
++5 Dexterity Vest, 9, 47
++5 Dexterity Vest, 9, 48
++5 Dexterity Vest, 9, 49
++5 Dexterity Vest, 9, 50
++5 Dexterity Vest, 9, 79
++5 Dexterity Vest, 10, -1
++5 Dexterity Vest, 10, 0
++5 Dexterity Vest, 10, 0
++5 Dexterity Vest, 10, 1
++5 Dexterity Vest, 10, 47
++5 Dexterity Vest, 10, 48
++5 Dexterity Vest, 10, 49
++5 Dexterity Vest, 10, 50
++5 Dexterity Vest, 10, 79
++5 Dexterity Vest, 11, -1
++5 Dexterity Vest, 11, 0
++5 Dexterity Vest, 11, 0
++5 Dexterity Vest, 11, 1
++5 Dexterity Vest, 11, 47
++5 Dexterity Vest, 11, 48
++5 Dexterity Vest, 11, 49
++5 Dexterity Vest, 11, 50
++5 Dexterity Vest, 11, 79
+Aged Brie, -2, 1
+Aged Brie, -2, 2
+Aged Brie, -2, 3
+Aged Brie, -2, 4
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 51
+Aged Brie, -2, 80
+Aged Brie, -1, 1
+Aged Brie, -1, 2
+Aged Brie, -1, 3
+Aged Brie, -1, 4
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 51
+Aged Brie, -1, 80
+Aged Brie, 0, 0
+Aged Brie, 0, 1
+Aged Brie, 0, 2
+Aged Brie, 0, 3
+Aged Brie, 0, 49
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 51
+Aged Brie, 0, 80
+Aged Brie, 4, 0
+Aged Brie, 4, 1
+Aged Brie, 4, 2
+Aged Brie, 4, 3
+Aged Brie, 4, 49
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 51
+Aged Brie, 4, 80
+Aged Brie, 5, 0
+Aged Brie, 5, 1
+Aged Brie, 5, 2
+Aged Brie, 5, 3
+Aged Brie, 5, 49
+Aged Brie, 5, 50
+Aged Brie, 5, 50
+Aged Brie, 5, 51
+Aged Brie, 5, 80
+Aged Brie, 9, 0
+Aged Brie, 9, 1
+Aged Brie, 9, 2
+Aged Brie, 9, 3
+Aged Brie, 9, 49
+Aged Brie, 9, 50
+Aged Brie, 9, 50
+Aged Brie, 9, 51
+Aged Brie, 9, 80
+Aged Brie, 10, 0
+Aged Brie, 10, 1
+Aged Brie, 10, 2
+Aged Brie, 10, 3
+Aged Brie, 10, 49
+Aged Brie, 10, 50
+Aged Brie, 10, 50
+Aged Brie, 10, 51
+Aged Brie, 10, 80
+Aged Brie, 11, 0
+Aged Brie, 11, 1
+Aged Brie, 11, 2
+Aged Brie, 11, 3
+Aged Brie, 11, 49
+Aged Brie, 11, 50
+Aged Brie, 11, 50
+Aged Brie, 11, 51
+Aged Brie, 11, 80
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, 0, 2
+Backstage passes to a TAFKAL80ETC concert, 0, 3
+Backstage passes to a TAFKAL80ETC concert, 0, 4
+Backstage passes to a TAFKAL80ETC concert, 0, 5
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 51
+Backstage passes to a TAFKAL80ETC concert, 0, 80
+Backstage passes to a TAFKAL80ETC concert, 4, 2
+Backstage passes to a TAFKAL80ETC concert, 4, 3
+Backstage passes to a TAFKAL80ETC concert, 4, 4
+Backstage passes to a TAFKAL80ETC concert, 4, 5
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 51
+Backstage passes to a TAFKAL80ETC concert, 4, 80
+Backstage passes to a TAFKAL80ETC concert, 5, 1
+Backstage passes to a TAFKAL80ETC concert, 5, 2
+Backstage passes to a TAFKAL80ETC concert, 5, 3
+Backstage passes to a TAFKAL80ETC concert, 5, 4
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 51
+Backstage passes to a TAFKAL80ETC concert, 5, 80
+Backstage passes to a TAFKAL80ETC concert, 9, 1
+Backstage passes to a TAFKAL80ETC concert, 9, 2
+Backstage passes to a TAFKAL80ETC concert, 9, 3
+Backstage passes to a TAFKAL80ETC concert, 9, 4
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 51
+Backstage passes to a TAFKAL80ETC concert, 9, 80
+Backstage passes to a TAFKAL80ETC concert, 10, 0
+Backstage passes to a TAFKAL80ETC concert, 10, 1
+Backstage passes to a TAFKAL80ETC concert, 10, 2
+Backstage passes to a TAFKAL80ETC concert, 10, 3
+Backstage passes to a TAFKAL80ETC concert, 10, 49
+Backstage passes to a TAFKAL80ETC concert, 10, 50
+Backstage passes to a TAFKAL80ETC concert, 10, 50
+Backstage passes to a TAFKAL80ETC concert, 10, 51
+Backstage passes to a TAFKAL80ETC concert, 10, 80
+Backstage passes to a TAFKAL80ETC concert, 11, 0
+Backstage passes to a TAFKAL80ETC concert, 11, 1
+Backstage passes to a TAFKAL80ETC concert, 11, 2
+Backstage passes to a TAFKAL80ETC concert, 11, 3
+Backstage passes to a TAFKAL80ETC concert, 11, 49
+Backstage passes to a TAFKAL80ETC concert, 11, 50
+Backstage passes to a TAFKAL80ETC concert, 11, 50
+Backstage passes to a TAFKAL80ETC concert, 11, 51
+Backstage passes to a TAFKAL80ETC concert, 11, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -2, -1
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 46
+Sulfuras, -2, 47
+Sulfuras, -2, 48
+Sulfuras, -2, 49
+Sulfuras, -2, 78
+Sulfuras, -1, -1
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 46
+Sulfuras, -1, 47
+Sulfuras, -1, 48
+Sulfuras, -1, 49
+Sulfuras, -1, 78
+Sulfuras, 0, -1
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 1
+Sulfuras, 0, 47
+Sulfuras, 0, 48
+Sulfuras, 0, 49
+Sulfuras, 0, 50
+Sulfuras, 0, 79
+Sulfuras, 4, -1
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 1
+Sulfuras, 4, 47
+Sulfuras, 4, 48
+Sulfuras, 4, 49
+Sulfuras, 4, 50
+Sulfuras, 4, 79
+Sulfuras, 5, -1
+Sulfuras, 5, 0
+Sulfuras, 5, 0
+Sulfuras, 5, 1
+Sulfuras, 5, 47
+Sulfuras, 5, 48
+Sulfuras, 5, 49
+Sulfuras, 5, 50
+Sulfuras, 5, 79
+Sulfuras, 9, -1
+Sulfuras, 9, 0
+Sulfuras, 9, 0
+Sulfuras, 9, 1
+Sulfuras, 9, 47
+Sulfuras, 9, 48
+Sulfuras, 9, 49
+Sulfuras, 9, 50
+Sulfuras, 9, 79
+Sulfuras, 10, -1
+Sulfuras, 10, 0
+Sulfuras, 10, 0
+Sulfuras, 10, 1
+Sulfuras, 10, 47
+Sulfuras, 10, 48
+Sulfuras, 10, 49
+Sulfuras, 10, 50
+Sulfuras, 10, 79
+Sulfuras, 11, -1
+Sulfuras, 11, 0
+Sulfuras, 11, 0
+Sulfuras, 11, 1
+Sulfuras, 11, 47
+Sulfuras, 11, 48
+Sulfuras, 11, 49
+Sulfuras, 11, 50
+Sulfuras, 11, 79
+Conjured Mana Cake, -2, -1
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 44
+Conjured Mana Cake, -2, 45
+Conjured Mana Cake, -2, 46
+Conjured Mana Cake, -2, 47
+Conjured Mana Cake, -2, 76
+Conjured Mana Cake, -1, -1
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 44
+Conjured Mana Cake, -1, 45
+Conjured Mana Cake, -1, 46
+Conjured Mana Cake, -1, 47
+Conjured Mana Cake, -1, 76
+Conjured Mana Cake, 0, -1
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 46
+Conjured Mana Cake, 0, 47
+Conjured Mana Cake, 0, 48
+Conjured Mana Cake, 0, 49
+Conjured Mana Cake, 0, 78
+Conjured Mana Cake, 4, -1
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 46
+Conjured Mana Cake, 4, 47
+Conjured Mana Cake, 4, 48
+Conjured Mana Cake, 4, 49
+Conjured Mana Cake, 4, 78
+Conjured Mana Cake, 5, -1
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 46
+Conjured Mana Cake, 5, 47
+Conjured Mana Cake, 5, 48
+Conjured Mana Cake, 5, 49
+Conjured Mana Cake, 5, 78
+Conjured Mana Cake, 9, -1
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 46
+Conjured Mana Cake, 9, 47
+Conjured Mana Cake, 9, 48
+Conjured Mana Cake, 9, 49
+Conjured Mana Cake, 9, 78
+Conjured Mana Cake, 10, -1
+Conjured Mana Cake, 10, 0
+Conjured Mana Cake, 10, 0
+Conjured Mana Cake, 10, 0
+Conjured Mana Cake, 10, 46
+Conjured Mana Cake, 10, 47
+Conjured Mana Cake, 10, 48
+Conjured Mana Cake, 10, 49
+Conjured Mana Cake, 10, 78
+Conjured Mana Cake, 11, -1
+Conjured Mana Cake, 11, 0
+Conjured Mana Cake, 11, 0
+Conjured Mana Cake, 11, 0
+Conjured Mana Cake, 11, 46
+Conjured Mana Cake, 11, 47
+Conjured Mana Cake, 11, 48
+Conjured Mana Cake, 11, 49
+Conjured Mana Cake, 11, 78
+Elixir of the Mongoose, -2, -1
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 46
+Elixir of the Mongoose, -2, 47
+Elixir of the Mongoose, -2, 48
+Elixir of the Mongoose, -2, 49
+Elixir of the Mongoose, -2, 78
+Elixir of the Mongoose, -1, -1
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 46
+Elixir of the Mongoose, -1, 47
+Elixir of the Mongoose, -1, 48
+Elixir of the Mongoose, -1, 49
+Elixir of the Mongoose, -1, 78
+Elixir of the Mongoose, 0, -1
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 1
+Elixir of the Mongoose, 0, 47
+Elixir of the Mongoose, 0, 48
+Elixir of the Mongoose, 0, 49
+Elixir of the Mongoose, 0, 50
+Elixir of the Mongoose, 0, 79
+Elixir of the Mongoose, 4, -1
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 1
+Elixir of the Mongoose, 4, 47
+Elixir of the Mongoose, 4, 48
+Elixir of the Mongoose, 4, 49
+Elixir of the Mongoose, 4, 50
+Elixir of the Mongoose, 4, 79
+Elixir of the Mongoose, 5, -1
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 1
+Elixir of the Mongoose, 5, 47
+Elixir of the Mongoose, 5, 48
+Elixir of the Mongoose, 5, 49
+Elixir of the Mongoose, 5, 50
+Elixir of the Mongoose, 5, 79
+Elixir of the Mongoose, 9, -1
+Elixir of the Mongoose, 9, 0
+Elixir of the Mongoose, 9, 0
+Elixir of the Mongoose, 9, 1
+Elixir of the Mongoose, 9, 47
+Elixir of the Mongoose, 9, 48
+Elixir of the Mongoose, 9, 49
+Elixir of the Mongoose, 9, 50
+Elixir of the Mongoose, 9, 79
+Elixir of the Mongoose, 10, -1
+Elixir of the Mongoose, 10, 0
+Elixir of the Mongoose, 10, 0
+Elixir of the Mongoose, 10, 1
+Elixir of the Mongoose, 10, 47
+Elixir of the Mongoose, 10, 48
+Elixir of the Mongoose, 10, 49
+Elixir of the Mongoose, 10, 50
+Elixir of the Mongoose, 10, 79
+Elixir of the Mongoose, 11, -1
+Elixir of the Mongoose, 11, 0
+Elixir of the Mongoose, 11, 0
+Elixir of the Mongoose, 11, 1
+Elixir of the Mongoose, 11, 47
+Elixir of the Mongoose, 11, 48
+Elixir of the Mongoose, 11, 49
+Elixir of the Mongoose, 11, 50
+Elixir of the Mongoose, 11, 79
+-------- day 2 --------
++5 Dexterity Vest, -3, -1
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 44
++5 Dexterity Vest, -3, 45
++5 Dexterity Vest, -3, 46
++5 Dexterity Vest, -3, 47
++5 Dexterity Vest, -3, 76
++5 Dexterity Vest, -2, -1
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 44
++5 Dexterity Vest, -2, 45
++5 Dexterity Vest, -2, 46
++5 Dexterity Vest, -2, 47
++5 Dexterity Vest, -2, 76
++5 Dexterity Vest, -1, -1
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 45
++5 Dexterity Vest, -1, 46
++5 Dexterity Vest, -1, 47
++5 Dexterity Vest, -1, 48
++5 Dexterity Vest, -1, 77
++5 Dexterity Vest, 3, -1
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 46
++5 Dexterity Vest, 3, 47
++5 Dexterity Vest, 3, 48
++5 Dexterity Vest, 3, 49
++5 Dexterity Vest, 3, 78
++5 Dexterity Vest, 4, -1
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 46
++5 Dexterity Vest, 4, 47
++5 Dexterity Vest, 4, 48
++5 Dexterity Vest, 4, 49
++5 Dexterity Vest, 4, 78
++5 Dexterity Vest, 8, -1
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 46
++5 Dexterity Vest, 8, 47
++5 Dexterity Vest, 8, 48
++5 Dexterity Vest, 8, 49
++5 Dexterity Vest, 8, 78
++5 Dexterity Vest, 9, -1
++5 Dexterity Vest, 9, 0
++5 Dexterity Vest, 9, 0
++5 Dexterity Vest, 9, 0
++5 Dexterity Vest, 9, 46
++5 Dexterity Vest, 9, 47
++5 Dexterity Vest, 9, 48
++5 Dexterity Vest, 9, 49
++5 Dexterity Vest, 9, 78
++5 Dexterity Vest, 10, -1
++5 Dexterity Vest, 10, 0
++5 Dexterity Vest, 10, 0
++5 Dexterity Vest, 10, 0
++5 Dexterity Vest, 10, 46
++5 Dexterity Vest, 10, 47
++5 Dexterity Vest, 10, 48
++5 Dexterity Vest, 10, 49
++5 Dexterity Vest, 10, 78
+Aged Brie, -3, 3
+Aged Brie, -3, 4
+Aged Brie, -3, 5
+Aged Brie, -3, 6
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 51
+Aged Brie, -3, 80
+Aged Brie, -2, 3
+Aged Brie, -2, 4
+Aged Brie, -2, 5
+Aged Brie, -2, 6
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 51
+Aged Brie, -2, 80
+Aged Brie, -1, 2
+Aged Brie, -1, 3
+Aged Brie, -1, 4
+Aged Brie, -1, 5
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 51
+Aged Brie, -1, 80
+Aged Brie, 3, 1
+Aged Brie, 3, 2
+Aged Brie, 3, 3
+Aged Brie, 3, 4
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 51
+Aged Brie, 3, 80
+Aged Brie, 4, 1
+Aged Brie, 4, 2
+Aged Brie, 4, 3
+Aged Brie, 4, 4
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 51
+Aged Brie, 4, 80
+Aged Brie, 8, 1
+Aged Brie, 8, 2
+Aged Brie, 8, 3
+Aged Brie, 8, 4
+Aged Brie, 8, 50
+Aged Brie, 8, 50
+Aged Brie, 8, 50
+Aged Brie, 8, 51
+Aged Brie, 8, 80
+Aged Brie, 9, 1
+Aged Brie, 9, 2
+Aged Brie, 9, 3
+Aged Brie, 9, 4
+Aged Brie, 9, 50
+Aged Brie, 9, 50
+Aged Brie, 9, 50
+Aged Brie, 9, 51
+Aged Brie, 9, 80
+Aged Brie, 10, 1
+Aged Brie, 10, 2
+Aged Brie, 10, 3
+Aged Brie, 10, 4
+Aged Brie, 10, 50
+Aged Brie, 10, 50
+Aged Brie, 10, 50
+Aged Brie, 10, 51
+Aged Brie, 10, 80
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, 3, 5
+Backstage passes to a TAFKAL80ETC concert, 3, 6
+Backstage passes to a TAFKAL80ETC concert, 3, 7
+Backstage passes to a TAFKAL80ETC concert, 3, 8
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 51
+Backstage passes to a TAFKAL80ETC concert, 3, 80
+Backstage passes to a TAFKAL80ETC concert, 4, 4
+Backstage passes to a TAFKAL80ETC concert, 4, 5
+Backstage passes to a TAFKAL80ETC concert, 4, 6
+Backstage passes to a TAFKAL80ETC concert, 4, 7
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 51
+Backstage passes to a TAFKAL80ETC concert, 4, 80
+Backstage passes to a TAFKAL80ETC concert, 8, 3
+Backstage passes to a TAFKAL80ETC concert, 8, 4
+Backstage passes to a TAFKAL80ETC concert, 8, 5
+Backstage passes to a TAFKAL80ETC concert, 8, 6
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 51
+Backstage passes to a TAFKAL80ETC concert, 8, 80
+Backstage passes to a TAFKAL80ETC concert, 9, 2
+Backstage passes to a TAFKAL80ETC concert, 9, 3
+Backstage passes to a TAFKAL80ETC concert, 9, 4
+Backstage passes to a TAFKAL80ETC concert, 9, 5
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 51
+Backstage passes to a TAFKAL80ETC concert, 9, 80
+Backstage passes to a TAFKAL80ETC concert, 10, 1
+Backstage passes to a TAFKAL80ETC concert, 10, 2
+Backstage passes to a TAFKAL80ETC concert, 10, 3
+Backstage passes to a TAFKAL80ETC concert, 10, 4
+Backstage passes to a TAFKAL80ETC concert, 10, 50
+Backstage passes to a TAFKAL80ETC concert, 10, 50
+Backstage passes to a TAFKAL80ETC concert, 10, 50
+Backstage passes to a TAFKAL80ETC concert, 10, 51
+Backstage passes to a TAFKAL80ETC concert, 10, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -3, -1
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 44
+Sulfuras, -3, 45
+Sulfuras, -3, 46
+Sulfuras, -3, 47
+Sulfuras, -3, 76
+Sulfuras, -2, -1
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 44
+Sulfuras, -2, 45
+Sulfuras, -2, 46
+Sulfuras, -2, 47
+Sulfuras, -2, 76
+Sulfuras, -1, -1
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 45
+Sulfuras, -1, 46
+Sulfuras, -1, 47
+Sulfuras, -1, 48
+Sulfuras, -1, 77
+Sulfuras, 3, -1
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 46
+Sulfuras, 3, 47
+Sulfuras, 3, 48
+Sulfuras, 3, 49
+Sulfuras, 3, 78
+Sulfuras, 4, -1
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 46
+Sulfuras, 4, 47
+Sulfuras, 4, 48
+Sulfuras, 4, 49
+Sulfuras, 4, 78
+Sulfuras, 8, -1
+Sulfuras, 8, 0
+Sulfuras, 8, 0
+Sulfuras, 8, 0
+Sulfuras, 8, 46
+Sulfuras, 8, 47
+Sulfuras, 8, 48
+Sulfuras, 8, 49
+Sulfuras, 8, 78
+Sulfuras, 9, -1
+Sulfuras, 9, 0
+Sulfuras, 9, 0
+Sulfuras, 9, 0
+Sulfuras, 9, 46
+Sulfuras, 9, 47
+Sulfuras, 9, 48
+Sulfuras, 9, 49
+Sulfuras, 9, 78
+Sulfuras, 10, -1
+Sulfuras, 10, 0
+Sulfuras, 10, 0
+Sulfuras, 10, 0
+Sulfuras, 10, 46
+Sulfuras, 10, 47
+Sulfuras, 10, 48
+Sulfuras, 10, 49
+Sulfuras, 10, 78
+Conjured Mana Cake, -3, -1
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 40
+Conjured Mana Cake, -3, 41
+Conjured Mana Cake, -3, 42
+Conjured Mana Cake, -3, 43
+Conjured Mana Cake, -3, 72
+Conjured Mana Cake, -2, -1
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 40
+Conjured Mana Cake, -2, 41
+Conjured Mana Cake, -2, 42
+Conjured Mana Cake, -2, 43
+Conjured Mana Cake, -2, 72
+Conjured Mana Cake, -1, -1
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 42
+Conjured Mana Cake, -1, 43
+Conjured Mana Cake, -1, 44
+Conjured Mana Cake, -1, 45
+Conjured Mana Cake, -1, 74
+Conjured Mana Cake, 3, -1
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 44
+Conjured Mana Cake, 3, 45
+Conjured Mana Cake, 3, 46
+Conjured Mana Cake, 3, 47
+Conjured Mana Cake, 3, 76
+Conjured Mana Cake, 4, -1
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 44
+Conjured Mana Cake, 4, 45
+Conjured Mana Cake, 4, 46
+Conjured Mana Cake, 4, 47
+Conjured Mana Cake, 4, 76
+Conjured Mana Cake, 8, -1
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 44
+Conjured Mana Cake, 8, 45
+Conjured Mana Cake, 8, 46
+Conjured Mana Cake, 8, 47
+Conjured Mana Cake, 8, 76
+Conjured Mana Cake, 9, -1
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 44
+Conjured Mana Cake, 9, 45
+Conjured Mana Cake, 9, 46
+Conjured Mana Cake, 9, 47
+Conjured Mana Cake, 9, 76
+Conjured Mana Cake, 10, -1
+Conjured Mana Cake, 10, 0
+Conjured Mana Cake, 10, 0
+Conjured Mana Cake, 10, 0
+Conjured Mana Cake, 10, 44
+Conjured Mana Cake, 10, 45
+Conjured Mana Cake, 10, 46
+Conjured Mana Cake, 10, 47
+Conjured Mana Cake, 10, 76
+Elixir of the Mongoose, -3, -1
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 44
+Elixir of the Mongoose, -3, 45
+Elixir of the Mongoose, -3, 46
+Elixir of the Mongoose, -3, 47
+Elixir of the Mongoose, -3, 76
+Elixir of the Mongoose, -2, -1
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 44
+Elixir of the Mongoose, -2, 45
+Elixir of the Mongoose, -2, 46
+Elixir of the Mongoose, -2, 47
+Elixir of the Mongoose, -2, 76
+Elixir of the Mongoose, -1, -1
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 45
+Elixir of the Mongoose, -1, 46
+Elixir of the Mongoose, -1, 47
+Elixir of the Mongoose, -1, 48
+Elixir of the Mongoose, -1, 77
+Elixir of the Mongoose, 3, -1
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 46
+Elixir of the Mongoose, 3, 47
+Elixir of the Mongoose, 3, 48
+Elixir of the Mongoose, 3, 49
+Elixir of the Mongoose, 3, 78
+Elixir of the Mongoose, 4, -1
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 46
+Elixir of the Mongoose, 4, 47
+Elixir of the Mongoose, 4, 48
+Elixir of the Mongoose, 4, 49
+Elixir of the Mongoose, 4, 78
+Elixir of the Mongoose, 8, -1
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 46
+Elixir of the Mongoose, 8, 47
+Elixir of the Mongoose, 8, 48
+Elixir of the Mongoose, 8, 49
+Elixir of the Mongoose, 8, 78
+Elixir of the Mongoose, 9, -1
+Elixir of the Mongoose, 9, 0
+Elixir of the Mongoose, 9, 0
+Elixir of the Mongoose, 9, 0
+Elixir of the Mongoose, 9, 46
+Elixir of the Mongoose, 9, 47
+Elixir of the Mongoose, 9, 48
+Elixir of the Mongoose, 9, 49
+Elixir of the Mongoose, 9, 78
+Elixir of the Mongoose, 10, -1
+Elixir of the Mongoose, 10, 0
+Elixir of the Mongoose, 10, 0
+Elixir of the Mongoose, 10, 0
+Elixir of the Mongoose, 10, 46
+Elixir of the Mongoose, 10, 47
+Elixir of the Mongoose, 10, 48
+Elixir of the Mongoose, 10, 49
+Elixir of the Mongoose, 10, 78
+-------- day 3 --------
++5 Dexterity Vest, -4, -1
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 42
++5 Dexterity Vest, -4, 43
++5 Dexterity Vest, -4, 44
++5 Dexterity Vest, -4, 45
++5 Dexterity Vest, -4, 74
++5 Dexterity Vest, -3, -1
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 42
++5 Dexterity Vest, -3, 43
++5 Dexterity Vest, -3, 44
++5 Dexterity Vest, -3, 45
++5 Dexterity Vest, -3, 74
++5 Dexterity Vest, -2, -1
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 43
++5 Dexterity Vest, -2, 44
++5 Dexterity Vest, -2, 45
++5 Dexterity Vest, -2, 46
++5 Dexterity Vest, -2, 75
++5 Dexterity Vest, 2, -1
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 45
++5 Dexterity Vest, 2, 46
++5 Dexterity Vest, 2, 47
++5 Dexterity Vest, 2, 48
++5 Dexterity Vest, 2, 77
++5 Dexterity Vest, 3, -1
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 45
++5 Dexterity Vest, 3, 46
++5 Dexterity Vest, 3, 47
++5 Dexterity Vest, 3, 48
++5 Dexterity Vest, 3, 77
++5 Dexterity Vest, 7, -1
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 45
++5 Dexterity Vest, 7, 46
++5 Dexterity Vest, 7, 47
++5 Dexterity Vest, 7, 48
++5 Dexterity Vest, 7, 77
++5 Dexterity Vest, 8, -1
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 45
++5 Dexterity Vest, 8, 46
++5 Dexterity Vest, 8, 47
++5 Dexterity Vest, 8, 48
++5 Dexterity Vest, 8, 77
++5 Dexterity Vest, 9, -1
++5 Dexterity Vest, 9, 0
++5 Dexterity Vest, 9, 0
++5 Dexterity Vest, 9, 0
++5 Dexterity Vest, 9, 45
++5 Dexterity Vest, 9, 46
++5 Dexterity Vest, 9, 47
++5 Dexterity Vest, 9, 48
++5 Dexterity Vest, 9, 77
+Aged Brie, -4, 5
+Aged Brie, -4, 6
+Aged Brie, -4, 7
+Aged Brie, -4, 8
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 51
+Aged Brie, -4, 80
+Aged Brie, -3, 5
+Aged Brie, -3, 6
+Aged Brie, -3, 7
+Aged Brie, -3, 8
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 51
+Aged Brie, -3, 80
+Aged Brie, -2, 4
+Aged Brie, -2, 5
+Aged Brie, -2, 6
+Aged Brie, -2, 7
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 51
+Aged Brie, -2, 80
+Aged Brie, 2, 2
+Aged Brie, 2, 3
+Aged Brie, 2, 4
+Aged Brie, 2, 5
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 51
+Aged Brie, 2, 80
+Aged Brie, 3, 2
+Aged Brie, 3, 3
+Aged Brie, 3, 4
+Aged Brie, 3, 5
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 51
+Aged Brie, 3, 80
+Aged Brie, 7, 2
+Aged Brie, 7, 3
+Aged Brie, 7, 4
+Aged Brie, 7, 5
+Aged Brie, 7, 50
+Aged Brie, 7, 50
+Aged Brie, 7, 50
+Aged Brie, 7, 51
+Aged Brie, 7, 80
+Aged Brie, 8, 2
+Aged Brie, 8, 3
+Aged Brie, 8, 4
+Aged Brie, 8, 5
+Aged Brie, 8, 50
+Aged Brie, 8, 50
+Aged Brie, 8, 50
+Aged Brie, 8, 51
+Aged Brie, 8, 80
+Aged Brie, 9, 2
+Aged Brie, 9, 3
+Aged Brie, 9, 4
+Aged Brie, 9, 5
+Aged Brie, 9, 50
+Aged Brie, 9, 50
+Aged Brie, 9, 50
+Aged Brie, 9, 51
+Aged Brie, 9, 80
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, 2, 8
+Backstage passes to a TAFKAL80ETC concert, 2, 9
+Backstage passes to a TAFKAL80ETC concert, 2, 10
+Backstage passes to a TAFKAL80ETC concert, 2, 11
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 51
+Backstage passes to a TAFKAL80ETC concert, 2, 80
+Backstage passes to a TAFKAL80ETC concert, 3, 7
+Backstage passes to a TAFKAL80ETC concert, 3, 8
+Backstage passes to a TAFKAL80ETC concert, 3, 9
+Backstage passes to a TAFKAL80ETC concert, 3, 10
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 51
+Backstage passes to a TAFKAL80ETC concert, 3, 80
+Backstage passes to a TAFKAL80ETC concert, 7, 5
+Backstage passes to a TAFKAL80ETC concert, 7, 6
+Backstage passes to a TAFKAL80ETC concert, 7, 7
+Backstage passes to a TAFKAL80ETC concert, 7, 8
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 51
+Backstage passes to a TAFKAL80ETC concert, 7, 80
+Backstage passes to a TAFKAL80ETC concert, 8, 4
+Backstage passes to a TAFKAL80ETC concert, 8, 5
+Backstage passes to a TAFKAL80ETC concert, 8, 6
+Backstage passes to a TAFKAL80ETC concert, 8, 7
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 51
+Backstage passes to a TAFKAL80ETC concert, 8, 80
+Backstage passes to a TAFKAL80ETC concert, 9, 3
+Backstage passes to a TAFKAL80ETC concert, 9, 4
+Backstage passes to a TAFKAL80ETC concert, 9, 5
+Backstage passes to a TAFKAL80ETC concert, 9, 6
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 50
+Backstage passes to a TAFKAL80ETC concert, 9, 51
+Backstage passes to a TAFKAL80ETC concert, 9, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -4, -1
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 42
+Sulfuras, -4, 43
+Sulfuras, -4, 44
+Sulfuras, -4, 45
+Sulfuras, -4, 74
+Sulfuras, -3, -1
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 42
+Sulfuras, -3, 43
+Sulfuras, -3, 44
+Sulfuras, -3, 45
+Sulfuras, -3, 74
+Sulfuras, -2, -1
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 43
+Sulfuras, -2, 44
+Sulfuras, -2, 45
+Sulfuras, -2, 46
+Sulfuras, -2, 75
+Sulfuras, 2, -1
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 45
+Sulfuras, 2, 46
+Sulfuras, 2, 47
+Sulfuras, 2, 48
+Sulfuras, 2, 77
+Sulfuras, 3, -1
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 45
+Sulfuras, 3, 46
+Sulfuras, 3, 47
+Sulfuras, 3, 48
+Sulfuras, 3, 77
+Sulfuras, 7, -1
+Sulfuras, 7, 0
+Sulfuras, 7, 0
+Sulfuras, 7, 0
+Sulfuras, 7, 45
+Sulfuras, 7, 46
+Sulfuras, 7, 47
+Sulfuras, 7, 48
+Sulfuras, 7, 77
+Sulfuras, 8, -1
+Sulfuras, 8, 0
+Sulfuras, 8, 0
+Sulfuras, 8, 0
+Sulfuras, 8, 45
+Sulfuras, 8, 46
+Sulfuras, 8, 47
+Sulfuras, 8, 48
+Sulfuras, 8, 77
+Sulfuras, 9, -1
+Sulfuras, 9, 0
+Sulfuras, 9, 0
+Sulfuras, 9, 0
+Sulfuras, 9, 45
+Sulfuras, 9, 46
+Sulfuras, 9, 47
+Sulfuras, 9, 48
+Sulfuras, 9, 77
+Conjured Mana Cake, -4, -1
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 36
+Conjured Mana Cake, -4, 37
+Conjured Mana Cake, -4, 38
+Conjured Mana Cake, -4, 39
+Conjured Mana Cake, -4, 68
+Conjured Mana Cake, -3, -1
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 36
+Conjured Mana Cake, -3, 37
+Conjured Mana Cake, -3, 38
+Conjured Mana Cake, -3, 39
+Conjured Mana Cake, -3, 68
+Conjured Mana Cake, -2, -1
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 38
+Conjured Mana Cake, -2, 39
+Conjured Mana Cake, -2, 40
+Conjured Mana Cake, -2, 41
+Conjured Mana Cake, -2, 70
+Conjured Mana Cake, 2, -1
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 42
+Conjured Mana Cake, 2, 43
+Conjured Mana Cake, 2, 44
+Conjured Mana Cake, 2, 45
+Conjured Mana Cake, 2, 74
+Conjured Mana Cake, 3, -1
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 42
+Conjured Mana Cake, 3, 43
+Conjured Mana Cake, 3, 44
+Conjured Mana Cake, 3, 45
+Conjured Mana Cake, 3, 74
+Conjured Mana Cake, 7, -1
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 42
+Conjured Mana Cake, 7, 43
+Conjured Mana Cake, 7, 44
+Conjured Mana Cake, 7, 45
+Conjured Mana Cake, 7, 74
+Conjured Mana Cake, 8, -1
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 42
+Conjured Mana Cake, 8, 43
+Conjured Mana Cake, 8, 44
+Conjured Mana Cake, 8, 45
+Conjured Mana Cake, 8, 74
+Conjured Mana Cake, 9, -1
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 0
+Conjured Mana Cake, 9, 42
+Conjured Mana Cake, 9, 43
+Conjured Mana Cake, 9, 44
+Conjured Mana Cake, 9, 45
+Conjured Mana Cake, 9, 74
+Elixir of the Mongoose, -4, -1
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 42
+Elixir of the Mongoose, -4, 43
+Elixir of the Mongoose, -4, 44
+Elixir of the Mongoose, -4, 45
+Elixir of the Mongoose, -4, 74
+Elixir of the Mongoose, -3, -1
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 42
+Elixir of the Mongoose, -3, 43
+Elixir of the Mongoose, -3, 44
+Elixir of the Mongoose, -3, 45
+Elixir of the Mongoose, -3, 74
+Elixir of the Mongoose, -2, -1
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 43
+Elixir of the Mongoose, -2, 44
+Elixir of the Mongoose, -2, 45
+Elixir of the Mongoose, -2, 46
+Elixir of the Mongoose, -2, 75
+Elixir of the Mongoose, 2, -1
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 45
+Elixir of the Mongoose, 2, 46
+Elixir of the Mongoose, 2, 47
+Elixir of the Mongoose, 2, 48
+Elixir of the Mongoose, 2, 77
+Elixir of the Mongoose, 3, -1
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 45
+Elixir of the Mongoose, 3, 46
+Elixir of the Mongoose, 3, 47
+Elixir of the Mongoose, 3, 48
+Elixir of the Mongoose, 3, 77
+Elixir of the Mongoose, 7, -1
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 45
+Elixir of the Mongoose, 7, 46
+Elixir of the Mongoose, 7, 47
+Elixir of the Mongoose, 7, 48
+Elixir of the Mongoose, 7, 77
+Elixir of the Mongoose, 8, -1
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 45
+Elixir of the Mongoose, 8, 46
+Elixir of the Mongoose, 8, 47
+Elixir of the Mongoose, 8, 48
+Elixir of the Mongoose, 8, 77
+Elixir of the Mongoose, 9, -1
+Elixir of the Mongoose, 9, 0
+Elixir of the Mongoose, 9, 0
+Elixir of the Mongoose, 9, 0
+Elixir of the Mongoose, 9, 45
+Elixir of the Mongoose, 9, 46
+Elixir of the Mongoose, 9, 47
+Elixir of the Mongoose, 9, 48
+Elixir of the Mongoose, 9, 77
+-------- day 4 --------
++5 Dexterity Vest, -5, -1
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 40
++5 Dexterity Vest, -5, 41
++5 Dexterity Vest, -5, 42
++5 Dexterity Vest, -5, 43
++5 Dexterity Vest, -5, 72
++5 Dexterity Vest, -4, -1
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 40
++5 Dexterity Vest, -4, 41
++5 Dexterity Vest, -4, 42
++5 Dexterity Vest, -4, 43
++5 Dexterity Vest, -4, 72
++5 Dexterity Vest, -3, -1
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 41
++5 Dexterity Vest, -3, 42
++5 Dexterity Vest, -3, 43
++5 Dexterity Vest, -3, 44
++5 Dexterity Vest, -3, 73
++5 Dexterity Vest, 1, -1
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 44
++5 Dexterity Vest, 1, 45
++5 Dexterity Vest, 1, 46
++5 Dexterity Vest, 1, 47
++5 Dexterity Vest, 1, 76
++5 Dexterity Vest, 2, -1
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 44
++5 Dexterity Vest, 2, 45
++5 Dexterity Vest, 2, 46
++5 Dexterity Vest, 2, 47
++5 Dexterity Vest, 2, 76
++5 Dexterity Vest, 6, -1
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 44
++5 Dexterity Vest, 6, 45
++5 Dexterity Vest, 6, 46
++5 Dexterity Vest, 6, 47
++5 Dexterity Vest, 6, 76
++5 Dexterity Vest, 7, -1
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 44
++5 Dexterity Vest, 7, 45
++5 Dexterity Vest, 7, 46
++5 Dexterity Vest, 7, 47
++5 Dexterity Vest, 7, 76
++5 Dexterity Vest, 8, -1
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 0
++5 Dexterity Vest, 8, 44
++5 Dexterity Vest, 8, 45
++5 Dexterity Vest, 8, 46
++5 Dexterity Vest, 8, 47
++5 Dexterity Vest, 8, 76
+Aged Brie, -5, 7
+Aged Brie, -5, 8
+Aged Brie, -5, 9
+Aged Brie, -5, 10
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 51
+Aged Brie, -5, 80
+Aged Brie, -4, 7
+Aged Brie, -4, 8
+Aged Brie, -4, 9
+Aged Brie, -4, 10
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 51
+Aged Brie, -4, 80
+Aged Brie, -3, 6
+Aged Brie, -3, 7
+Aged Brie, -3, 8
+Aged Brie, -3, 9
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 51
+Aged Brie, -3, 80
+Aged Brie, 1, 3
+Aged Brie, 1, 4
+Aged Brie, 1, 5
+Aged Brie, 1, 6
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 51
+Aged Brie, 1, 80
+Aged Brie, 2, 3
+Aged Brie, 2, 4
+Aged Brie, 2, 5
+Aged Brie, 2, 6
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 51
+Aged Brie, 2, 80
+Aged Brie, 6, 3
+Aged Brie, 6, 4
+Aged Brie, 6, 5
+Aged Brie, 6, 6
+Aged Brie, 6, 50
+Aged Brie, 6, 50
+Aged Brie, 6, 50
+Aged Brie, 6, 51
+Aged Brie, 6, 80
+Aged Brie, 7, 3
+Aged Brie, 7, 4
+Aged Brie, 7, 5
+Aged Brie, 7, 6
+Aged Brie, 7, 50
+Aged Brie, 7, 50
+Aged Brie, 7, 50
+Aged Brie, 7, 51
+Aged Brie, 7, 80
+Aged Brie, 8, 3
+Aged Brie, 8, 4
+Aged Brie, 8, 5
+Aged Brie, 8, 6
+Aged Brie, 8, 50
+Aged Brie, 8, 50
+Aged Brie, 8, 50
+Aged Brie, 8, 51
+Aged Brie, 8, 80
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, 1, 11
+Backstage passes to a TAFKAL80ETC concert, 1, 12
+Backstage passes to a TAFKAL80ETC concert, 1, 13
+Backstage passes to a TAFKAL80ETC concert, 1, 14
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 51
+Backstage passes to a TAFKAL80ETC concert, 1, 80
+Backstage passes to a TAFKAL80ETC concert, 2, 10
+Backstage passes to a TAFKAL80ETC concert, 2, 11
+Backstage passes to a TAFKAL80ETC concert, 2, 12
+Backstage passes to a TAFKAL80ETC concert, 2, 13
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 51
+Backstage passes to a TAFKAL80ETC concert, 2, 80
+Backstage passes to a TAFKAL80ETC concert, 6, 7
+Backstage passes to a TAFKAL80ETC concert, 6, 8
+Backstage passes to a TAFKAL80ETC concert, 6, 9
+Backstage passes to a TAFKAL80ETC concert, 6, 10
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 51
+Backstage passes to a TAFKAL80ETC concert, 6, 80
+Backstage passes to a TAFKAL80ETC concert, 7, 6
+Backstage passes to a TAFKAL80ETC concert, 7, 7
+Backstage passes to a TAFKAL80ETC concert, 7, 8
+Backstage passes to a TAFKAL80ETC concert, 7, 9
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 51
+Backstage passes to a TAFKAL80ETC concert, 7, 80
+Backstage passes to a TAFKAL80ETC concert, 8, 5
+Backstage passes to a TAFKAL80ETC concert, 8, 6
+Backstage passes to a TAFKAL80ETC concert, 8, 7
+Backstage passes to a TAFKAL80ETC concert, 8, 8
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 50
+Backstage passes to a TAFKAL80ETC concert, 8, 51
+Backstage passes to a TAFKAL80ETC concert, 8, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -5, -1
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 40
+Sulfuras, -5, 41
+Sulfuras, -5, 42
+Sulfuras, -5, 43
+Sulfuras, -5, 72
+Sulfuras, -4, -1
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 40
+Sulfuras, -4, 41
+Sulfuras, -4, 42
+Sulfuras, -4, 43
+Sulfuras, -4, 72
+Sulfuras, -3, -1
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 41
+Sulfuras, -3, 42
+Sulfuras, -3, 43
+Sulfuras, -3, 44
+Sulfuras, -3, 73
+Sulfuras, 1, -1
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 44
+Sulfuras, 1, 45
+Sulfuras, 1, 46
+Sulfuras, 1, 47
+Sulfuras, 1, 76
+Sulfuras, 2, -1
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 44
+Sulfuras, 2, 45
+Sulfuras, 2, 46
+Sulfuras, 2, 47
+Sulfuras, 2, 76
+Sulfuras, 6, -1
+Sulfuras, 6, 0
+Sulfuras, 6, 0
+Sulfuras, 6, 0
+Sulfuras, 6, 44
+Sulfuras, 6, 45
+Sulfuras, 6, 46
+Sulfuras, 6, 47
+Sulfuras, 6, 76
+Sulfuras, 7, -1
+Sulfuras, 7, 0
+Sulfuras, 7, 0
+Sulfuras, 7, 0
+Sulfuras, 7, 44
+Sulfuras, 7, 45
+Sulfuras, 7, 46
+Sulfuras, 7, 47
+Sulfuras, 7, 76
+Sulfuras, 8, -1
+Sulfuras, 8, 0
+Sulfuras, 8, 0
+Sulfuras, 8, 0
+Sulfuras, 8, 44
+Sulfuras, 8, 45
+Sulfuras, 8, 46
+Sulfuras, 8, 47
+Sulfuras, 8, 76
+Conjured Mana Cake, -5, -1
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 32
+Conjured Mana Cake, -5, 33
+Conjured Mana Cake, -5, 34
+Conjured Mana Cake, -5, 35
+Conjured Mana Cake, -5, 64
+Conjured Mana Cake, -4, -1
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 32
+Conjured Mana Cake, -4, 33
+Conjured Mana Cake, -4, 34
+Conjured Mana Cake, -4, 35
+Conjured Mana Cake, -4, 64
+Conjured Mana Cake, -3, -1
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 34
+Conjured Mana Cake, -3, 35
+Conjured Mana Cake, -3, 36
+Conjured Mana Cake, -3, 37
+Conjured Mana Cake, -3, 66
+Conjured Mana Cake, 1, -1
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 40
+Conjured Mana Cake, 1, 41
+Conjured Mana Cake, 1, 42
+Conjured Mana Cake, 1, 43
+Conjured Mana Cake, 1, 72
+Conjured Mana Cake, 2, -1
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 40
+Conjured Mana Cake, 2, 41
+Conjured Mana Cake, 2, 42
+Conjured Mana Cake, 2, 43
+Conjured Mana Cake, 2, 72
+Conjured Mana Cake, 6, -1
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 40
+Conjured Mana Cake, 6, 41
+Conjured Mana Cake, 6, 42
+Conjured Mana Cake, 6, 43
+Conjured Mana Cake, 6, 72
+Conjured Mana Cake, 7, -1
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 40
+Conjured Mana Cake, 7, 41
+Conjured Mana Cake, 7, 42
+Conjured Mana Cake, 7, 43
+Conjured Mana Cake, 7, 72
+Conjured Mana Cake, 8, -1
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 0
+Conjured Mana Cake, 8, 40
+Conjured Mana Cake, 8, 41
+Conjured Mana Cake, 8, 42
+Conjured Mana Cake, 8, 43
+Conjured Mana Cake, 8, 72
+Elixir of the Mongoose, -5, -1
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 40
+Elixir of the Mongoose, -5, 41
+Elixir of the Mongoose, -5, 42
+Elixir of the Mongoose, -5, 43
+Elixir of the Mongoose, -5, 72
+Elixir of the Mongoose, -4, -1
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 40
+Elixir of the Mongoose, -4, 41
+Elixir of the Mongoose, -4, 42
+Elixir of the Mongoose, -4, 43
+Elixir of the Mongoose, -4, 72
+Elixir of the Mongoose, -3, -1
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 41
+Elixir of the Mongoose, -3, 42
+Elixir of the Mongoose, -3, 43
+Elixir of the Mongoose, -3, 44
+Elixir of the Mongoose, -3, 73
+Elixir of the Mongoose, 1, -1
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 44
+Elixir of the Mongoose, 1, 45
+Elixir of the Mongoose, 1, 46
+Elixir of the Mongoose, 1, 47
+Elixir of the Mongoose, 1, 76
+Elixir of the Mongoose, 2, -1
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 44
+Elixir of the Mongoose, 2, 45
+Elixir of the Mongoose, 2, 46
+Elixir of the Mongoose, 2, 47
+Elixir of the Mongoose, 2, 76
+Elixir of the Mongoose, 6, -1
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 44
+Elixir of the Mongoose, 6, 45
+Elixir of the Mongoose, 6, 46
+Elixir of the Mongoose, 6, 47
+Elixir of the Mongoose, 6, 76
+Elixir of the Mongoose, 7, -1
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 44
+Elixir of the Mongoose, 7, 45
+Elixir of the Mongoose, 7, 46
+Elixir of the Mongoose, 7, 47
+Elixir of the Mongoose, 7, 76
+Elixir of the Mongoose, 8, -1
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 0
+Elixir of the Mongoose, 8, 44
+Elixir of the Mongoose, 8, 45
+Elixir of the Mongoose, 8, 46
+Elixir of the Mongoose, 8, 47
+Elixir of the Mongoose, 8, 76
+-------- day 5 --------
++5 Dexterity Vest, -6, -1
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 38
++5 Dexterity Vest, -6, 39
++5 Dexterity Vest, -6, 40
++5 Dexterity Vest, -6, 41
++5 Dexterity Vest, -6, 70
++5 Dexterity Vest, -5, -1
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 38
++5 Dexterity Vest, -5, 39
++5 Dexterity Vest, -5, 40
++5 Dexterity Vest, -5, 41
++5 Dexterity Vest, -5, 70
++5 Dexterity Vest, -4, -1
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 39
++5 Dexterity Vest, -4, 40
++5 Dexterity Vest, -4, 41
++5 Dexterity Vest, -4, 42
++5 Dexterity Vest, -4, 71
++5 Dexterity Vest, 0, -1
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 43
++5 Dexterity Vest, 0, 44
++5 Dexterity Vest, 0, 45
++5 Dexterity Vest, 0, 46
++5 Dexterity Vest, 0, 75
++5 Dexterity Vest, 1, -1
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 43
++5 Dexterity Vest, 1, 44
++5 Dexterity Vest, 1, 45
++5 Dexterity Vest, 1, 46
++5 Dexterity Vest, 1, 75
++5 Dexterity Vest, 5, -1
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 43
++5 Dexterity Vest, 5, 44
++5 Dexterity Vest, 5, 45
++5 Dexterity Vest, 5, 46
++5 Dexterity Vest, 5, 75
++5 Dexterity Vest, 6, -1
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 43
++5 Dexterity Vest, 6, 44
++5 Dexterity Vest, 6, 45
++5 Dexterity Vest, 6, 46
++5 Dexterity Vest, 6, 75
++5 Dexterity Vest, 7, -1
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 0
++5 Dexterity Vest, 7, 43
++5 Dexterity Vest, 7, 44
++5 Dexterity Vest, 7, 45
++5 Dexterity Vest, 7, 46
++5 Dexterity Vest, 7, 75
+Aged Brie, -6, 9
+Aged Brie, -6, 10
+Aged Brie, -6, 11
+Aged Brie, -6, 12
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 51
+Aged Brie, -6, 80
+Aged Brie, -5, 9
+Aged Brie, -5, 10
+Aged Brie, -5, 11
+Aged Brie, -5, 12
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 51
+Aged Brie, -5, 80
+Aged Brie, -4, 8
+Aged Brie, -4, 9
+Aged Brie, -4, 10
+Aged Brie, -4, 11
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 51
+Aged Brie, -4, 80
+Aged Brie, 0, 4
+Aged Brie, 0, 5
+Aged Brie, 0, 6
+Aged Brie, 0, 7
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 51
+Aged Brie, 0, 80
+Aged Brie, 1, 4
+Aged Brie, 1, 5
+Aged Brie, 1, 6
+Aged Brie, 1, 7
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 51
+Aged Brie, 1, 80
+Aged Brie, 5, 4
+Aged Brie, 5, 5
+Aged Brie, 5, 6
+Aged Brie, 5, 7
+Aged Brie, 5, 50
+Aged Brie, 5, 50
+Aged Brie, 5, 50
+Aged Brie, 5, 51
+Aged Brie, 5, 80
+Aged Brie, 6, 4
+Aged Brie, 6, 5
+Aged Brie, 6, 6
+Aged Brie, 6, 7
+Aged Brie, 6, 50
+Aged Brie, 6, 50
+Aged Brie, 6, 50
+Aged Brie, 6, 51
+Aged Brie, 6, 80
+Aged Brie, 7, 4
+Aged Brie, 7, 5
+Aged Brie, 7, 6
+Aged Brie, 7, 7
+Aged Brie, 7, 50
+Aged Brie, 7, 50
+Aged Brie, 7, 50
+Aged Brie, 7, 51
+Aged Brie, 7, 80
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, 0, 14
+Backstage passes to a TAFKAL80ETC concert, 0, 15
+Backstage passes to a TAFKAL80ETC concert, 0, 16
+Backstage passes to a TAFKAL80ETC concert, 0, 17
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 51
+Backstage passes to a TAFKAL80ETC concert, 0, 80
+Backstage passes to a TAFKAL80ETC concert, 1, 13
+Backstage passes to a TAFKAL80ETC concert, 1, 14
+Backstage passes to a TAFKAL80ETC concert, 1, 15
+Backstage passes to a TAFKAL80ETC concert, 1, 16
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 51
+Backstage passes to a TAFKAL80ETC concert, 1, 80
+Backstage passes to a TAFKAL80ETC concert, 5, 9
+Backstage passes to a TAFKAL80ETC concert, 5, 10
+Backstage passes to a TAFKAL80ETC concert, 5, 11
+Backstage passes to a TAFKAL80ETC concert, 5, 12
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 51
+Backstage passes to a TAFKAL80ETC concert, 5, 80
+Backstage passes to a TAFKAL80ETC concert, 6, 8
+Backstage passes to a TAFKAL80ETC concert, 6, 9
+Backstage passes to a TAFKAL80ETC concert, 6, 10
+Backstage passes to a TAFKAL80ETC concert, 6, 11
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 51
+Backstage passes to a TAFKAL80ETC concert, 6, 80
+Backstage passes to a TAFKAL80ETC concert, 7, 7
+Backstage passes to a TAFKAL80ETC concert, 7, 8
+Backstage passes to a TAFKAL80ETC concert, 7, 9
+Backstage passes to a TAFKAL80ETC concert, 7, 10
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 50
+Backstage passes to a TAFKAL80ETC concert, 7, 51
+Backstage passes to a TAFKAL80ETC concert, 7, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -6, -1
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 38
+Sulfuras, -6, 39
+Sulfuras, -6, 40
+Sulfuras, -6, 41
+Sulfuras, -6, 70
+Sulfuras, -5, -1
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 38
+Sulfuras, -5, 39
+Sulfuras, -5, 40
+Sulfuras, -5, 41
+Sulfuras, -5, 70
+Sulfuras, -4, -1
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 39
+Sulfuras, -4, 40
+Sulfuras, -4, 41
+Sulfuras, -4, 42
+Sulfuras, -4, 71
+Sulfuras, 0, -1
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 43
+Sulfuras, 0, 44
+Sulfuras, 0, 45
+Sulfuras, 0, 46
+Sulfuras, 0, 75
+Sulfuras, 1, -1
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 43
+Sulfuras, 1, 44
+Sulfuras, 1, 45
+Sulfuras, 1, 46
+Sulfuras, 1, 75
+Sulfuras, 5, -1
+Sulfuras, 5, 0
+Sulfuras, 5, 0
+Sulfuras, 5, 0
+Sulfuras, 5, 43
+Sulfuras, 5, 44
+Sulfuras, 5, 45
+Sulfuras, 5, 46
+Sulfuras, 5, 75
+Sulfuras, 6, -1
+Sulfuras, 6, 0
+Sulfuras, 6, 0
+Sulfuras, 6, 0
+Sulfuras, 6, 43
+Sulfuras, 6, 44
+Sulfuras, 6, 45
+Sulfuras, 6, 46
+Sulfuras, 6, 75
+Sulfuras, 7, -1
+Sulfuras, 7, 0
+Sulfuras, 7, 0
+Sulfuras, 7, 0
+Sulfuras, 7, 43
+Sulfuras, 7, 44
+Sulfuras, 7, 45
+Sulfuras, 7, 46
+Sulfuras, 7, 75
+Conjured Mana Cake, -6, -1
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 28
+Conjured Mana Cake, -6, 29
+Conjured Mana Cake, -6, 30
+Conjured Mana Cake, -6, 31
+Conjured Mana Cake, -6, 60
+Conjured Mana Cake, -5, -1
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 28
+Conjured Mana Cake, -5, 29
+Conjured Mana Cake, -5, 30
+Conjured Mana Cake, -5, 31
+Conjured Mana Cake, -5, 60
+Conjured Mana Cake, -4, -1
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 30
+Conjured Mana Cake, -4, 31
+Conjured Mana Cake, -4, 32
+Conjured Mana Cake, -4, 33
+Conjured Mana Cake, -4, 62
+Conjured Mana Cake, 0, -1
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 38
+Conjured Mana Cake, 0, 39
+Conjured Mana Cake, 0, 40
+Conjured Mana Cake, 0, 41
+Conjured Mana Cake, 0, 70
+Conjured Mana Cake, 1, -1
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 38
+Conjured Mana Cake, 1, 39
+Conjured Mana Cake, 1, 40
+Conjured Mana Cake, 1, 41
+Conjured Mana Cake, 1, 70
+Conjured Mana Cake, 5, -1
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 38
+Conjured Mana Cake, 5, 39
+Conjured Mana Cake, 5, 40
+Conjured Mana Cake, 5, 41
+Conjured Mana Cake, 5, 70
+Conjured Mana Cake, 6, -1
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 38
+Conjured Mana Cake, 6, 39
+Conjured Mana Cake, 6, 40
+Conjured Mana Cake, 6, 41
+Conjured Mana Cake, 6, 70
+Conjured Mana Cake, 7, -1
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 0
+Conjured Mana Cake, 7, 38
+Conjured Mana Cake, 7, 39
+Conjured Mana Cake, 7, 40
+Conjured Mana Cake, 7, 41
+Conjured Mana Cake, 7, 70
+Elixir of the Mongoose, -6, -1
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 38
+Elixir of the Mongoose, -6, 39
+Elixir of the Mongoose, -6, 40
+Elixir of the Mongoose, -6, 41
+Elixir of the Mongoose, -6, 70
+Elixir of the Mongoose, -5, -1
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 38
+Elixir of the Mongoose, -5, 39
+Elixir of the Mongoose, -5, 40
+Elixir of the Mongoose, -5, 41
+Elixir of the Mongoose, -5, 70
+Elixir of the Mongoose, -4, -1
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 39
+Elixir of the Mongoose, -4, 40
+Elixir of the Mongoose, -4, 41
+Elixir of the Mongoose, -4, 42
+Elixir of the Mongoose, -4, 71
+Elixir of the Mongoose, 0, -1
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 43
+Elixir of the Mongoose, 0, 44
+Elixir of the Mongoose, 0, 45
+Elixir of the Mongoose, 0, 46
+Elixir of the Mongoose, 0, 75
+Elixir of the Mongoose, 1, -1
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 43
+Elixir of the Mongoose, 1, 44
+Elixir of the Mongoose, 1, 45
+Elixir of the Mongoose, 1, 46
+Elixir of the Mongoose, 1, 75
+Elixir of the Mongoose, 5, -1
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 43
+Elixir of the Mongoose, 5, 44
+Elixir of the Mongoose, 5, 45
+Elixir of the Mongoose, 5, 46
+Elixir of the Mongoose, 5, 75
+Elixir of the Mongoose, 6, -1
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 43
+Elixir of the Mongoose, 6, 44
+Elixir of the Mongoose, 6, 45
+Elixir of the Mongoose, 6, 46
+Elixir of the Mongoose, 6, 75
+Elixir of the Mongoose, 7, -1
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 0
+Elixir of the Mongoose, 7, 43
+Elixir of the Mongoose, 7, 44
+Elixir of the Mongoose, 7, 45
+Elixir of the Mongoose, 7, 46
+Elixir of the Mongoose, 7, 75
+-------- day 6 --------
++5 Dexterity Vest, -7, -1
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 36
++5 Dexterity Vest, -7, 37
++5 Dexterity Vest, -7, 38
++5 Dexterity Vest, -7, 39
++5 Dexterity Vest, -7, 68
++5 Dexterity Vest, -6, -1
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 36
++5 Dexterity Vest, -6, 37
++5 Dexterity Vest, -6, 38
++5 Dexterity Vest, -6, 39
++5 Dexterity Vest, -6, 68
++5 Dexterity Vest, -5, -1
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 37
++5 Dexterity Vest, -5, 38
++5 Dexterity Vest, -5, 39
++5 Dexterity Vest, -5, 40
++5 Dexterity Vest, -5, 69
++5 Dexterity Vest, -1, -1
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 41
++5 Dexterity Vest, -1, 42
++5 Dexterity Vest, -1, 43
++5 Dexterity Vest, -1, 44
++5 Dexterity Vest, -1, 73
++5 Dexterity Vest, 0, -1
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 42
++5 Dexterity Vest, 0, 43
++5 Dexterity Vest, 0, 44
++5 Dexterity Vest, 0, 45
++5 Dexterity Vest, 0, 74
++5 Dexterity Vest, 4, -1
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 42
++5 Dexterity Vest, 4, 43
++5 Dexterity Vest, 4, 44
++5 Dexterity Vest, 4, 45
++5 Dexterity Vest, 4, 74
++5 Dexterity Vest, 5, -1
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 42
++5 Dexterity Vest, 5, 43
++5 Dexterity Vest, 5, 44
++5 Dexterity Vest, 5, 45
++5 Dexterity Vest, 5, 74
++5 Dexterity Vest, 6, -1
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 0
++5 Dexterity Vest, 6, 42
++5 Dexterity Vest, 6, 43
++5 Dexterity Vest, 6, 44
++5 Dexterity Vest, 6, 45
++5 Dexterity Vest, 6, 74
+Aged Brie, -7, 11
+Aged Brie, -7, 12
+Aged Brie, -7, 13
+Aged Brie, -7, 14
+Aged Brie, -7, 50
+Aged Brie, -7, 50
+Aged Brie, -7, 50
+Aged Brie, -7, 51
+Aged Brie, -7, 80
+Aged Brie, -6, 11
+Aged Brie, -6, 12
+Aged Brie, -6, 13
+Aged Brie, -6, 14
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 51
+Aged Brie, -6, 80
+Aged Brie, -5, 10
+Aged Brie, -5, 11
+Aged Brie, -5, 12
+Aged Brie, -5, 13
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 51
+Aged Brie, -5, 80
+Aged Brie, -1, 6
+Aged Brie, -1, 7
+Aged Brie, -1, 8
+Aged Brie, -1, 9
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 51
+Aged Brie, -1, 80
+Aged Brie, 0, 5
+Aged Brie, 0, 6
+Aged Brie, 0, 7
+Aged Brie, 0, 8
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 51
+Aged Brie, 0, 80
+Aged Brie, 4, 5
+Aged Brie, 4, 6
+Aged Brie, 4, 7
+Aged Brie, 4, 8
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 51
+Aged Brie, 4, 80
+Aged Brie, 5, 5
+Aged Brie, 5, 6
+Aged Brie, 5, 7
+Aged Brie, 5, 8
+Aged Brie, 5, 50
+Aged Brie, 5, 50
+Aged Brie, 5, 50
+Aged Brie, 5, 51
+Aged Brie, 5, 80
+Aged Brie, 6, 5
+Aged Brie, 6, 6
+Aged Brie, 6, 7
+Aged Brie, 6, 8
+Aged Brie, 6, 50
+Aged Brie, 6, 50
+Aged Brie, 6, 50
+Aged Brie, 6, 51
+Aged Brie, 6, 80
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, 0, 16
+Backstage passes to a TAFKAL80ETC concert, 0, 17
+Backstage passes to a TAFKAL80ETC concert, 0, 18
+Backstage passes to a TAFKAL80ETC concert, 0, 19
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 51
+Backstage passes to a TAFKAL80ETC concert, 0, 80
+Backstage passes to a TAFKAL80ETC concert, 4, 12
+Backstage passes to a TAFKAL80ETC concert, 4, 13
+Backstage passes to a TAFKAL80ETC concert, 4, 14
+Backstage passes to a TAFKAL80ETC concert, 4, 15
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 51
+Backstage passes to a TAFKAL80ETC concert, 4, 80
+Backstage passes to a TAFKAL80ETC concert, 5, 10
+Backstage passes to a TAFKAL80ETC concert, 5, 11
+Backstage passes to a TAFKAL80ETC concert, 5, 12
+Backstage passes to a TAFKAL80ETC concert, 5, 13
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 51
+Backstage passes to a TAFKAL80ETC concert, 5, 80
+Backstage passes to a TAFKAL80ETC concert, 6, 9
+Backstage passes to a TAFKAL80ETC concert, 6, 10
+Backstage passes to a TAFKAL80ETC concert, 6, 11
+Backstage passes to a TAFKAL80ETC concert, 6, 12
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 50
+Backstage passes to a TAFKAL80ETC concert, 6, 51
+Backstage passes to a TAFKAL80ETC concert, 6, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -7, -1
+Sulfuras, -7, 0
+Sulfuras, -7, 0
+Sulfuras, -7, 0
+Sulfuras, -7, 36
+Sulfuras, -7, 37
+Sulfuras, -7, 38
+Sulfuras, -7, 39
+Sulfuras, -7, 68
+Sulfuras, -6, -1
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 36
+Sulfuras, -6, 37
+Sulfuras, -6, 38
+Sulfuras, -6, 39
+Sulfuras, -6, 68
+Sulfuras, -5, -1
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 37
+Sulfuras, -5, 38
+Sulfuras, -5, 39
+Sulfuras, -5, 40
+Sulfuras, -5, 69
+Sulfuras, -1, -1
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 41
+Sulfuras, -1, 42
+Sulfuras, -1, 43
+Sulfuras, -1, 44
+Sulfuras, -1, 73
+Sulfuras, 0, -1
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 42
+Sulfuras, 0, 43
+Sulfuras, 0, 44
+Sulfuras, 0, 45
+Sulfuras, 0, 74
+Sulfuras, 4, -1
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 42
+Sulfuras, 4, 43
+Sulfuras, 4, 44
+Sulfuras, 4, 45
+Sulfuras, 4, 74
+Sulfuras, 5, -1
+Sulfuras, 5, 0
+Sulfuras, 5, 0
+Sulfuras, 5, 0
+Sulfuras, 5, 42
+Sulfuras, 5, 43
+Sulfuras, 5, 44
+Sulfuras, 5, 45
+Sulfuras, 5, 74
+Sulfuras, 6, -1
+Sulfuras, 6, 0
+Sulfuras, 6, 0
+Sulfuras, 6, 0
+Sulfuras, 6, 42
+Sulfuras, 6, 43
+Sulfuras, 6, 44
+Sulfuras, 6, 45
+Sulfuras, 6, 74
+Conjured Mana Cake, -7, -1
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 24
+Conjured Mana Cake, -7, 25
+Conjured Mana Cake, -7, 26
+Conjured Mana Cake, -7, 27
+Conjured Mana Cake, -7, 56
+Conjured Mana Cake, -6, -1
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 24
+Conjured Mana Cake, -6, 25
+Conjured Mana Cake, -6, 26
+Conjured Mana Cake, -6, 27
+Conjured Mana Cake, -6, 56
+Conjured Mana Cake, -5, -1
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 26
+Conjured Mana Cake, -5, 27
+Conjured Mana Cake, -5, 28
+Conjured Mana Cake, -5, 29
+Conjured Mana Cake, -5, 58
+Conjured Mana Cake, -1, -1
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 34
+Conjured Mana Cake, -1, 35
+Conjured Mana Cake, -1, 36
+Conjured Mana Cake, -1, 37
+Conjured Mana Cake, -1, 66
+Conjured Mana Cake, 0, -1
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 36
+Conjured Mana Cake, 0, 37
+Conjured Mana Cake, 0, 38
+Conjured Mana Cake, 0, 39
+Conjured Mana Cake, 0, 68
+Conjured Mana Cake, 4, -1
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 36
+Conjured Mana Cake, 4, 37
+Conjured Mana Cake, 4, 38
+Conjured Mana Cake, 4, 39
+Conjured Mana Cake, 4, 68
+Conjured Mana Cake, 5, -1
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 36
+Conjured Mana Cake, 5, 37
+Conjured Mana Cake, 5, 38
+Conjured Mana Cake, 5, 39
+Conjured Mana Cake, 5, 68
+Conjured Mana Cake, 6, -1
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 0
+Conjured Mana Cake, 6, 36
+Conjured Mana Cake, 6, 37
+Conjured Mana Cake, 6, 38
+Conjured Mana Cake, 6, 39
+Conjured Mana Cake, 6, 68
+Elixir of the Mongoose, -7, -1
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 36
+Elixir of the Mongoose, -7, 37
+Elixir of the Mongoose, -7, 38
+Elixir of the Mongoose, -7, 39
+Elixir of the Mongoose, -7, 68
+Elixir of the Mongoose, -6, -1
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 36
+Elixir of the Mongoose, -6, 37
+Elixir of the Mongoose, -6, 38
+Elixir of the Mongoose, -6, 39
+Elixir of the Mongoose, -6, 68
+Elixir of the Mongoose, -5, -1
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 37
+Elixir of the Mongoose, -5, 38
+Elixir of the Mongoose, -5, 39
+Elixir of the Mongoose, -5, 40
+Elixir of the Mongoose, -5, 69
+Elixir of the Mongoose, -1, -1
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 41
+Elixir of the Mongoose, -1, 42
+Elixir of the Mongoose, -1, 43
+Elixir of the Mongoose, -1, 44
+Elixir of the Mongoose, -1, 73
+Elixir of the Mongoose, 0, -1
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 42
+Elixir of the Mongoose, 0, 43
+Elixir of the Mongoose, 0, 44
+Elixir of the Mongoose, 0, 45
+Elixir of the Mongoose, 0, 74
+Elixir of the Mongoose, 4, -1
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 42
+Elixir of the Mongoose, 4, 43
+Elixir of the Mongoose, 4, 44
+Elixir of the Mongoose, 4, 45
+Elixir of the Mongoose, 4, 74
+Elixir of the Mongoose, 5, -1
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 42
+Elixir of the Mongoose, 5, 43
+Elixir of the Mongoose, 5, 44
+Elixir of the Mongoose, 5, 45
+Elixir of the Mongoose, 5, 74
+Elixir of the Mongoose, 6, -1
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 0
+Elixir of the Mongoose, 6, 42
+Elixir of the Mongoose, 6, 43
+Elixir of the Mongoose, 6, 44
+Elixir of the Mongoose, 6, 45
+Elixir of the Mongoose, 6, 74
+-------- day 7 --------
++5 Dexterity Vest, -8, -1
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 34
++5 Dexterity Vest, -8, 35
++5 Dexterity Vest, -8, 36
++5 Dexterity Vest, -8, 37
++5 Dexterity Vest, -8, 66
++5 Dexterity Vest, -7, -1
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 34
++5 Dexterity Vest, -7, 35
++5 Dexterity Vest, -7, 36
++5 Dexterity Vest, -7, 37
++5 Dexterity Vest, -7, 66
++5 Dexterity Vest, -6, -1
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 35
++5 Dexterity Vest, -6, 36
++5 Dexterity Vest, -6, 37
++5 Dexterity Vest, -6, 38
++5 Dexterity Vest, -6, 67
++5 Dexterity Vest, -2, -1
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 39
++5 Dexterity Vest, -2, 40
++5 Dexterity Vest, -2, 41
++5 Dexterity Vest, -2, 42
++5 Dexterity Vest, -2, 71
++5 Dexterity Vest, -1, -1
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 40
++5 Dexterity Vest, -1, 41
++5 Dexterity Vest, -1, 42
++5 Dexterity Vest, -1, 43
++5 Dexterity Vest, -1, 72
++5 Dexterity Vest, 3, -1
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 41
++5 Dexterity Vest, 3, 42
++5 Dexterity Vest, 3, 43
++5 Dexterity Vest, 3, 44
++5 Dexterity Vest, 3, 73
++5 Dexterity Vest, 4, -1
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 41
++5 Dexterity Vest, 4, 42
++5 Dexterity Vest, 4, 43
++5 Dexterity Vest, 4, 44
++5 Dexterity Vest, 4, 73
++5 Dexterity Vest, 5, -1
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 0
++5 Dexterity Vest, 5, 41
++5 Dexterity Vest, 5, 42
++5 Dexterity Vest, 5, 43
++5 Dexterity Vest, 5, 44
++5 Dexterity Vest, 5, 73
+Aged Brie, -8, 13
+Aged Brie, -8, 14
+Aged Brie, -8, 15
+Aged Brie, -8, 16
+Aged Brie, -8, 50
+Aged Brie, -8, 50
+Aged Brie, -8, 50
+Aged Brie, -8, 51
+Aged Brie, -8, 80
+Aged Brie, -7, 13
+Aged Brie, -7, 14
+Aged Brie, -7, 15
+Aged Brie, -7, 16
+Aged Brie, -7, 50
+Aged Brie, -7, 50
+Aged Brie, -7, 50
+Aged Brie, -7, 51
+Aged Brie, -7, 80
+Aged Brie, -6, 12
+Aged Brie, -6, 13
+Aged Brie, -6, 14
+Aged Brie, -6, 15
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 51
+Aged Brie, -6, 80
+Aged Brie, -2, 8
+Aged Brie, -2, 9
+Aged Brie, -2, 10
+Aged Brie, -2, 11
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 51
+Aged Brie, -2, 80
+Aged Brie, -1, 7
+Aged Brie, -1, 8
+Aged Brie, -1, 9
+Aged Brie, -1, 10
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 51
+Aged Brie, -1, 80
+Aged Brie, 3, 6
+Aged Brie, 3, 7
+Aged Brie, 3, 8
+Aged Brie, 3, 9
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 51
+Aged Brie, 3, 80
+Aged Brie, 4, 6
+Aged Brie, 4, 7
+Aged Brie, 4, 8
+Aged Brie, 4, 9
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 51
+Aged Brie, 4, 80
+Aged Brie, 5, 6
+Aged Brie, 5, 7
+Aged Brie, 5, 8
+Aged Brie, 5, 9
+Aged Brie, 5, 50
+Aged Brie, 5, 50
+Aged Brie, 5, 50
+Aged Brie, 5, 51
+Aged Brie, 5, 80
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, 3, 15
+Backstage passes to a TAFKAL80ETC concert, 3, 16
+Backstage passes to a TAFKAL80ETC concert, 3, 17
+Backstage passes to a TAFKAL80ETC concert, 3, 18
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 51
+Backstage passes to a TAFKAL80ETC concert, 3, 80
+Backstage passes to a TAFKAL80ETC concert, 4, 13
+Backstage passes to a TAFKAL80ETC concert, 4, 14
+Backstage passes to a TAFKAL80ETC concert, 4, 15
+Backstage passes to a TAFKAL80ETC concert, 4, 16
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 51
+Backstage passes to a TAFKAL80ETC concert, 4, 80
+Backstage passes to a TAFKAL80ETC concert, 5, 11
+Backstage passes to a TAFKAL80ETC concert, 5, 12
+Backstage passes to a TAFKAL80ETC concert, 5, 13
+Backstage passes to a TAFKAL80ETC concert, 5, 14
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 50
+Backstage passes to a TAFKAL80ETC concert, 5, 51
+Backstage passes to a TAFKAL80ETC concert, 5, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -8, -1
+Sulfuras, -8, 0
+Sulfuras, -8, 0
+Sulfuras, -8, 0
+Sulfuras, -8, 34
+Sulfuras, -8, 35
+Sulfuras, -8, 36
+Sulfuras, -8, 37
+Sulfuras, -8, 66
+Sulfuras, -7, -1
+Sulfuras, -7, 0
+Sulfuras, -7, 0
+Sulfuras, -7, 0
+Sulfuras, -7, 34
+Sulfuras, -7, 35
+Sulfuras, -7, 36
+Sulfuras, -7, 37
+Sulfuras, -7, 66
+Sulfuras, -6, -1
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 35
+Sulfuras, -6, 36
+Sulfuras, -6, 37
+Sulfuras, -6, 38
+Sulfuras, -6, 67
+Sulfuras, -2, -1
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 39
+Sulfuras, -2, 40
+Sulfuras, -2, 41
+Sulfuras, -2, 42
+Sulfuras, -2, 71
+Sulfuras, -1, -1
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 40
+Sulfuras, -1, 41
+Sulfuras, -1, 42
+Sulfuras, -1, 43
+Sulfuras, -1, 72
+Sulfuras, 3, -1
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 41
+Sulfuras, 3, 42
+Sulfuras, 3, 43
+Sulfuras, 3, 44
+Sulfuras, 3, 73
+Sulfuras, 4, -1
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 41
+Sulfuras, 4, 42
+Sulfuras, 4, 43
+Sulfuras, 4, 44
+Sulfuras, 4, 73
+Sulfuras, 5, -1
+Sulfuras, 5, 0
+Sulfuras, 5, 0
+Sulfuras, 5, 0
+Sulfuras, 5, 41
+Sulfuras, 5, 42
+Sulfuras, 5, 43
+Sulfuras, 5, 44
+Sulfuras, 5, 73
+Conjured Mana Cake, -8, -1
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 20
+Conjured Mana Cake, -8, 21
+Conjured Mana Cake, -8, 22
+Conjured Mana Cake, -8, 23
+Conjured Mana Cake, -8, 52
+Conjured Mana Cake, -7, -1
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 20
+Conjured Mana Cake, -7, 21
+Conjured Mana Cake, -7, 22
+Conjured Mana Cake, -7, 23
+Conjured Mana Cake, -7, 52
+Conjured Mana Cake, -6, -1
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 22
+Conjured Mana Cake, -6, 23
+Conjured Mana Cake, -6, 24
+Conjured Mana Cake, -6, 25
+Conjured Mana Cake, -6, 54
+Conjured Mana Cake, -2, -1
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 30
+Conjured Mana Cake, -2, 31
+Conjured Mana Cake, -2, 32
+Conjured Mana Cake, -2, 33
+Conjured Mana Cake, -2, 62
+Conjured Mana Cake, -1, -1
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 32
+Conjured Mana Cake, -1, 33
+Conjured Mana Cake, -1, 34
+Conjured Mana Cake, -1, 35
+Conjured Mana Cake, -1, 64
+Conjured Mana Cake, 3, -1
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 34
+Conjured Mana Cake, 3, 35
+Conjured Mana Cake, 3, 36
+Conjured Mana Cake, 3, 37
+Conjured Mana Cake, 3, 66
+Conjured Mana Cake, 4, -1
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 34
+Conjured Mana Cake, 4, 35
+Conjured Mana Cake, 4, 36
+Conjured Mana Cake, 4, 37
+Conjured Mana Cake, 4, 66
+Conjured Mana Cake, 5, -1
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 0
+Conjured Mana Cake, 5, 34
+Conjured Mana Cake, 5, 35
+Conjured Mana Cake, 5, 36
+Conjured Mana Cake, 5, 37
+Conjured Mana Cake, 5, 66
+Elixir of the Mongoose, -8, -1
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 34
+Elixir of the Mongoose, -8, 35
+Elixir of the Mongoose, -8, 36
+Elixir of the Mongoose, -8, 37
+Elixir of the Mongoose, -8, 66
+Elixir of the Mongoose, -7, -1
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 34
+Elixir of the Mongoose, -7, 35
+Elixir of the Mongoose, -7, 36
+Elixir of the Mongoose, -7, 37
+Elixir of the Mongoose, -7, 66
+Elixir of the Mongoose, -6, -1
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 35
+Elixir of the Mongoose, -6, 36
+Elixir of the Mongoose, -6, 37
+Elixir of the Mongoose, -6, 38
+Elixir of the Mongoose, -6, 67
+Elixir of the Mongoose, -2, -1
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 39
+Elixir of the Mongoose, -2, 40
+Elixir of the Mongoose, -2, 41
+Elixir of the Mongoose, -2, 42
+Elixir of the Mongoose, -2, 71
+Elixir of the Mongoose, -1, -1
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 40
+Elixir of the Mongoose, -1, 41
+Elixir of the Mongoose, -1, 42
+Elixir of the Mongoose, -1, 43
+Elixir of the Mongoose, -1, 72
+Elixir of the Mongoose, 3, -1
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 41
+Elixir of the Mongoose, 3, 42
+Elixir of the Mongoose, 3, 43
+Elixir of the Mongoose, 3, 44
+Elixir of the Mongoose, 3, 73
+Elixir of the Mongoose, 4, -1
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 41
+Elixir of the Mongoose, 4, 42
+Elixir of the Mongoose, 4, 43
+Elixir of the Mongoose, 4, 44
+Elixir of the Mongoose, 4, 73
+Elixir of the Mongoose, 5, -1
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 0
+Elixir of the Mongoose, 5, 41
+Elixir of the Mongoose, 5, 42
+Elixir of the Mongoose, 5, 43
+Elixir of the Mongoose, 5, 44
+Elixir of the Mongoose, 5, 73
+-------- day 8 --------
++5 Dexterity Vest, -9, -1
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 32
++5 Dexterity Vest, -9, 33
++5 Dexterity Vest, -9, 34
++5 Dexterity Vest, -9, 35
++5 Dexterity Vest, -9, 64
++5 Dexterity Vest, -8, -1
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 32
++5 Dexterity Vest, -8, 33
++5 Dexterity Vest, -8, 34
++5 Dexterity Vest, -8, 35
++5 Dexterity Vest, -8, 64
++5 Dexterity Vest, -7, -1
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 33
++5 Dexterity Vest, -7, 34
++5 Dexterity Vest, -7, 35
++5 Dexterity Vest, -7, 36
++5 Dexterity Vest, -7, 65
++5 Dexterity Vest, -3, -1
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 37
++5 Dexterity Vest, -3, 38
++5 Dexterity Vest, -3, 39
++5 Dexterity Vest, -3, 40
++5 Dexterity Vest, -3, 69
++5 Dexterity Vest, -2, -1
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 38
++5 Dexterity Vest, -2, 39
++5 Dexterity Vest, -2, 40
++5 Dexterity Vest, -2, 41
++5 Dexterity Vest, -2, 70
++5 Dexterity Vest, 2, -1
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 40
++5 Dexterity Vest, 2, 41
++5 Dexterity Vest, 2, 42
++5 Dexterity Vest, 2, 43
++5 Dexterity Vest, 2, 72
++5 Dexterity Vest, 3, -1
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 40
++5 Dexterity Vest, 3, 41
++5 Dexterity Vest, 3, 42
++5 Dexterity Vest, 3, 43
++5 Dexterity Vest, 3, 72
++5 Dexterity Vest, 4, -1
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 0
++5 Dexterity Vest, 4, 40
++5 Dexterity Vest, 4, 41
++5 Dexterity Vest, 4, 42
++5 Dexterity Vest, 4, 43
++5 Dexterity Vest, 4, 72
+Aged Brie, -9, 15
+Aged Brie, -9, 16
+Aged Brie, -9, 17
+Aged Brie, -9, 18
+Aged Brie, -9, 50
+Aged Brie, -9, 50
+Aged Brie, -9, 50
+Aged Brie, -9, 51
+Aged Brie, -9, 80
+Aged Brie, -8, 15
+Aged Brie, -8, 16
+Aged Brie, -8, 17
+Aged Brie, -8, 18
+Aged Brie, -8, 50
+Aged Brie, -8, 50
+Aged Brie, -8, 50
+Aged Brie, -8, 51
+Aged Brie, -8, 80
+Aged Brie, -7, 14
+Aged Brie, -7, 15
+Aged Brie, -7, 16
+Aged Brie, -7, 17
+Aged Brie, -7, 50
+Aged Brie, -7, 50
+Aged Brie, -7, 50
+Aged Brie, -7, 51
+Aged Brie, -7, 80
+Aged Brie, -3, 10
+Aged Brie, -3, 11
+Aged Brie, -3, 12
+Aged Brie, -3, 13
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 51
+Aged Brie, -3, 80
+Aged Brie, -2, 9
+Aged Brie, -2, 10
+Aged Brie, -2, 11
+Aged Brie, -2, 12
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 51
+Aged Brie, -2, 80
+Aged Brie, 2, 7
+Aged Brie, 2, 8
+Aged Brie, 2, 9
+Aged Brie, 2, 10
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 51
+Aged Brie, 2, 80
+Aged Brie, 3, 7
+Aged Brie, 3, 8
+Aged Brie, 3, 9
+Aged Brie, 3, 10
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 51
+Aged Brie, 3, 80
+Aged Brie, 4, 7
+Aged Brie, 4, 8
+Aged Brie, 4, 9
+Aged Brie, 4, 10
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 50
+Aged Brie, 4, 51
+Aged Brie, 4, 80
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, 2, 18
+Backstage passes to a TAFKAL80ETC concert, 2, 19
+Backstage passes to a TAFKAL80ETC concert, 2, 20
+Backstage passes to a TAFKAL80ETC concert, 2, 21
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 51
+Backstage passes to a TAFKAL80ETC concert, 2, 80
+Backstage passes to a TAFKAL80ETC concert, 3, 16
+Backstage passes to a TAFKAL80ETC concert, 3, 17
+Backstage passes to a TAFKAL80ETC concert, 3, 18
+Backstage passes to a TAFKAL80ETC concert, 3, 19
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 51
+Backstage passes to a TAFKAL80ETC concert, 3, 80
+Backstage passes to a TAFKAL80ETC concert, 4, 14
+Backstage passes to a TAFKAL80ETC concert, 4, 15
+Backstage passes to a TAFKAL80ETC concert, 4, 16
+Backstage passes to a TAFKAL80ETC concert, 4, 17
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 50
+Backstage passes to a TAFKAL80ETC concert, 4, 51
+Backstage passes to a TAFKAL80ETC concert, 4, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -9, -1
+Sulfuras, -9, 0
+Sulfuras, -9, 0
+Sulfuras, -9, 0
+Sulfuras, -9, 32
+Sulfuras, -9, 33
+Sulfuras, -9, 34
+Sulfuras, -9, 35
+Sulfuras, -9, 64
+Sulfuras, -8, -1
+Sulfuras, -8, 0
+Sulfuras, -8, 0
+Sulfuras, -8, 0
+Sulfuras, -8, 32
+Sulfuras, -8, 33
+Sulfuras, -8, 34
+Sulfuras, -8, 35
+Sulfuras, -8, 64
+Sulfuras, -7, -1
+Sulfuras, -7, 0
+Sulfuras, -7, 0
+Sulfuras, -7, 0
+Sulfuras, -7, 33
+Sulfuras, -7, 34
+Sulfuras, -7, 35
+Sulfuras, -7, 36
+Sulfuras, -7, 65
+Sulfuras, -3, -1
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 37
+Sulfuras, -3, 38
+Sulfuras, -3, 39
+Sulfuras, -3, 40
+Sulfuras, -3, 69
+Sulfuras, -2, -1
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 38
+Sulfuras, -2, 39
+Sulfuras, -2, 40
+Sulfuras, -2, 41
+Sulfuras, -2, 70
+Sulfuras, 2, -1
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 40
+Sulfuras, 2, 41
+Sulfuras, 2, 42
+Sulfuras, 2, 43
+Sulfuras, 2, 72
+Sulfuras, 3, -1
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 40
+Sulfuras, 3, 41
+Sulfuras, 3, 42
+Sulfuras, 3, 43
+Sulfuras, 3, 72
+Sulfuras, 4, -1
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 0
+Sulfuras, 4, 40
+Sulfuras, 4, 41
+Sulfuras, 4, 42
+Sulfuras, 4, 43
+Sulfuras, 4, 72
+Conjured Mana Cake, -9, -1
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 16
+Conjured Mana Cake, -9, 17
+Conjured Mana Cake, -9, 18
+Conjured Mana Cake, -9, 19
+Conjured Mana Cake, -9, 48
+Conjured Mana Cake, -8, -1
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 16
+Conjured Mana Cake, -8, 17
+Conjured Mana Cake, -8, 18
+Conjured Mana Cake, -8, 19
+Conjured Mana Cake, -8, 48
+Conjured Mana Cake, -7, -1
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 18
+Conjured Mana Cake, -7, 19
+Conjured Mana Cake, -7, 20
+Conjured Mana Cake, -7, 21
+Conjured Mana Cake, -7, 50
+Conjured Mana Cake, -3, -1
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 26
+Conjured Mana Cake, -3, 27
+Conjured Mana Cake, -3, 28
+Conjured Mana Cake, -3, 29
+Conjured Mana Cake, -3, 58
+Conjured Mana Cake, -2, -1
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 28
+Conjured Mana Cake, -2, 29
+Conjured Mana Cake, -2, 30
+Conjured Mana Cake, -2, 31
+Conjured Mana Cake, -2, 60
+Conjured Mana Cake, 2, -1
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 32
+Conjured Mana Cake, 2, 33
+Conjured Mana Cake, 2, 34
+Conjured Mana Cake, 2, 35
+Conjured Mana Cake, 2, 64
+Conjured Mana Cake, 3, -1
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 32
+Conjured Mana Cake, 3, 33
+Conjured Mana Cake, 3, 34
+Conjured Mana Cake, 3, 35
+Conjured Mana Cake, 3, 64
+Conjured Mana Cake, 4, -1
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 0
+Conjured Mana Cake, 4, 32
+Conjured Mana Cake, 4, 33
+Conjured Mana Cake, 4, 34
+Conjured Mana Cake, 4, 35
+Conjured Mana Cake, 4, 64
+Elixir of the Mongoose, -9, -1
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 32
+Elixir of the Mongoose, -9, 33
+Elixir of the Mongoose, -9, 34
+Elixir of the Mongoose, -9, 35
+Elixir of the Mongoose, -9, 64
+Elixir of the Mongoose, -8, -1
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 32
+Elixir of the Mongoose, -8, 33
+Elixir of the Mongoose, -8, 34
+Elixir of the Mongoose, -8, 35
+Elixir of the Mongoose, -8, 64
+Elixir of the Mongoose, -7, -1
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 33
+Elixir of the Mongoose, -7, 34
+Elixir of the Mongoose, -7, 35
+Elixir of the Mongoose, -7, 36
+Elixir of the Mongoose, -7, 65
+Elixir of the Mongoose, -3, -1
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 37
+Elixir of the Mongoose, -3, 38
+Elixir of the Mongoose, -3, 39
+Elixir of the Mongoose, -3, 40
+Elixir of the Mongoose, -3, 69
+Elixir of the Mongoose, -2, -1
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 38
+Elixir of the Mongoose, -2, 39
+Elixir of the Mongoose, -2, 40
+Elixir of the Mongoose, -2, 41
+Elixir of the Mongoose, -2, 70
+Elixir of the Mongoose, 2, -1
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 40
+Elixir of the Mongoose, 2, 41
+Elixir of the Mongoose, 2, 42
+Elixir of the Mongoose, 2, 43
+Elixir of the Mongoose, 2, 72
+Elixir of the Mongoose, 3, -1
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 40
+Elixir of the Mongoose, 3, 41
+Elixir of the Mongoose, 3, 42
+Elixir of the Mongoose, 3, 43
+Elixir of the Mongoose, 3, 72
+Elixir of the Mongoose, 4, -1
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 0
+Elixir of the Mongoose, 4, 40
+Elixir of the Mongoose, 4, 41
+Elixir of the Mongoose, 4, 42
+Elixir of the Mongoose, 4, 43
+Elixir of the Mongoose, 4, 72
+-------- day 9 --------
++5 Dexterity Vest, -10, -1
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 30
++5 Dexterity Vest, -10, 31
++5 Dexterity Vest, -10, 32
++5 Dexterity Vest, -10, 33
++5 Dexterity Vest, -10, 62
++5 Dexterity Vest, -9, -1
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 30
++5 Dexterity Vest, -9, 31
++5 Dexterity Vest, -9, 32
++5 Dexterity Vest, -9, 33
++5 Dexterity Vest, -9, 62
++5 Dexterity Vest, -8, -1
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 0
++5 Dexterity Vest, -8, 31
++5 Dexterity Vest, -8, 32
++5 Dexterity Vest, -8, 33
++5 Dexterity Vest, -8, 34
++5 Dexterity Vest, -8, 63
++5 Dexterity Vest, -4, -1
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 35
++5 Dexterity Vest, -4, 36
++5 Dexterity Vest, -4, 37
++5 Dexterity Vest, -4, 38
++5 Dexterity Vest, -4, 67
++5 Dexterity Vest, -3, -1
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 0
++5 Dexterity Vest, -3, 36
++5 Dexterity Vest, -3, 37
++5 Dexterity Vest, -3, 38
++5 Dexterity Vest, -3, 39
++5 Dexterity Vest, -3, 68
++5 Dexterity Vest, 1, -1
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 39
++5 Dexterity Vest, 1, 40
++5 Dexterity Vest, 1, 41
++5 Dexterity Vest, 1, 42
++5 Dexterity Vest, 1, 71
++5 Dexterity Vest, 2, -1
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 39
++5 Dexterity Vest, 2, 40
++5 Dexterity Vest, 2, 41
++5 Dexterity Vest, 2, 42
++5 Dexterity Vest, 2, 71
++5 Dexterity Vest, 3, -1
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 0
++5 Dexterity Vest, 3, 39
++5 Dexterity Vest, 3, 40
++5 Dexterity Vest, 3, 41
++5 Dexterity Vest, 3, 42
++5 Dexterity Vest, 3, 71
+Aged Brie, -10, 17
+Aged Brie, -10, 18
+Aged Brie, -10, 19
+Aged Brie, -10, 20
+Aged Brie, -10, 50
+Aged Brie, -10, 50
+Aged Brie, -10, 50
+Aged Brie, -10, 51
+Aged Brie, -10, 80
+Aged Brie, -9, 17
+Aged Brie, -9, 18
+Aged Brie, -9, 19
+Aged Brie, -9, 20
+Aged Brie, -9, 50
+Aged Brie, -9, 50
+Aged Brie, -9, 50
+Aged Brie, -9, 51
+Aged Brie, -9, 80
+Aged Brie, -8, 16
+Aged Brie, -8, 17
+Aged Brie, -8, 18
+Aged Brie, -8, 19
+Aged Brie, -8, 50
+Aged Brie, -8, 50
+Aged Brie, -8, 50
+Aged Brie, -8, 51
+Aged Brie, -8, 80
+Aged Brie, -4, 12
+Aged Brie, -4, 13
+Aged Brie, -4, 14
+Aged Brie, -4, 15
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 51
+Aged Brie, -4, 80
+Aged Brie, -3, 11
+Aged Brie, -3, 12
+Aged Brie, -3, 13
+Aged Brie, -3, 14
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 50
+Aged Brie, -3, 51
+Aged Brie, -3, 80
+Aged Brie, 1, 8
+Aged Brie, 1, 9
+Aged Brie, 1, 10
+Aged Brie, 1, 11
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 51
+Aged Brie, 1, 80
+Aged Brie, 2, 8
+Aged Brie, 2, 9
+Aged Brie, 2, 10
+Aged Brie, 2, 11
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 51
+Aged Brie, 2, 80
+Aged Brie, 3, 8
+Aged Brie, 3, 9
+Aged Brie, 3, 10
+Aged Brie, 3, 11
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 50
+Aged Brie, 3, 51
+Aged Brie, 3, 80
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -8, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, -3, 0
+Backstage passes to a TAFKAL80ETC concert, 1, 21
+Backstage passes to a TAFKAL80ETC concert, 1, 22
+Backstage passes to a TAFKAL80ETC concert, 1, 23
+Backstage passes to a TAFKAL80ETC concert, 1, 24
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 51
+Backstage passes to a TAFKAL80ETC concert, 1, 80
+Backstage passes to a TAFKAL80ETC concert, 2, 19
+Backstage passes to a TAFKAL80ETC concert, 2, 20
+Backstage passes to a TAFKAL80ETC concert, 2, 21
+Backstage passes to a TAFKAL80ETC concert, 2, 22
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 51
+Backstage passes to a TAFKAL80ETC concert, 2, 80
+Backstage passes to a TAFKAL80ETC concert, 3, 17
+Backstage passes to a TAFKAL80ETC concert, 3, 18
+Backstage passes to a TAFKAL80ETC concert, 3, 19
+Backstage passes to a TAFKAL80ETC concert, 3, 20
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 50
+Backstage passes to a TAFKAL80ETC concert, 3, 51
+Backstage passes to a TAFKAL80ETC concert, 3, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -10, -1
+Sulfuras, -10, 0
+Sulfuras, -10, 0
+Sulfuras, -10, 0
+Sulfuras, -10, 30
+Sulfuras, -10, 31
+Sulfuras, -10, 32
+Sulfuras, -10, 33
+Sulfuras, -10, 62
+Sulfuras, -9, -1
+Sulfuras, -9, 0
+Sulfuras, -9, 0
+Sulfuras, -9, 0
+Sulfuras, -9, 30
+Sulfuras, -9, 31
+Sulfuras, -9, 32
+Sulfuras, -9, 33
+Sulfuras, -9, 62
+Sulfuras, -8, -1
+Sulfuras, -8, 0
+Sulfuras, -8, 0
+Sulfuras, -8, 0
+Sulfuras, -8, 31
+Sulfuras, -8, 32
+Sulfuras, -8, 33
+Sulfuras, -8, 34
+Sulfuras, -8, 63
+Sulfuras, -4, -1
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 35
+Sulfuras, -4, 36
+Sulfuras, -4, 37
+Sulfuras, -4, 38
+Sulfuras, -4, 67
+Sulfuras, -3, -1
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 0
+Sulfuras, -3, 36
+Sulfuras, -3, 37
+Sulfuras, -3, 38
+Sulfuras, -3, 39
+Sulfuras, -3, 68
+Sulfuras, 1, -1
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 39
+Sulfuras, 1, 40
+Sulfuras, 1, 41
+Sulfuras, 1, 42
+Sulfuras, 1, 71
+Sulfuras, 2, -1
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 39
+Sulfuras, 2, 40
+Sulfuras, 2, 41
+Sulfuras, 2, 42
+Sulfuras, 2, 71
+Sulfuras, 3, -1
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 0
+Sulfuras, 3, 39
+Sulfuras, 3, 40
+Sulfuras, 3, 41
+Sulfuras, 3, 42
+Sulfuras, 3, 71
+Conjured Mana Cake, -10, -1
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 12
+Conjured Mana Cake, -10, 13
+Conjured Mana Cake, -10, 14
+Conjured Mana Cake, -10, 15
+Conjured Mana Cake, -10, 44
+Conjured Mana Cake, -9, -1
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 12
+Conjured Mana Cake, -9, 13
+Conjured Mana Cake, -9, 14
+Conjured Mana Cake, -9, 15
+Conjured Mana Cake, -9, 44
+Conjured Mana Cake, -8, -1
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 0
+Conjured Mana Cake, -8, 14
+Conjured Mana Cake, -8, 15
+Conjured Mana Cake, -8, 16
+Conjured Mana Cake, -8, 17
+Conjured Mana Cake, -8, 46
+Conjured Mana Cake, -4, -1
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 22
+Conjured Mana Cake, -4, 23
+Conjured Mana Cake, -4, 24
+Conjured Mana Cake, -4, 25
+Conjured Mana Cake, -4, 54
+Conjured Mana Cake, -3, -1
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 0
+Conjured Mana Cake, -3, 24
+Conjured Mana Cake, -3, 25
+Conjured Mana Cake, -3, 26
+Conjured Mana Cake, -3, 27
+Conjured Mana Cake, -3, 56
+Conjured Mana Cake, 1, -1
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 30
+Conjured Mana Cake, 1, 31
+Conjured Mana Cake, 1, 32
+Conjured Mana Cake, 1, 33
+Conjured Mana Cake, 1, 62
+Conjured Mana Cake, 2, -1
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 30
+Conjured Mana Cake, 2, 31
+Conjured Mana Cake, 2, 32
+Conjured Mana Cake, 2, 33
+Conjured Mana Cake, 2, 62
+Conjured Mana Cake, 3, -1
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 0
+Conjured Mana Cake, 3, 30
+Conjured Mana Cake, 3, 31
+Conjured Mana Cake, 3, 32
+Conjured Mana Cake, 3, 33
+Conjured Mana Cake, 3, 62
+Elixir of the Mongoose, -10, -1
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 30
+Elixir of the Mongoose, -10, 31
+Elixir of the Mongoose, -10, 32
+Elixir of the Mongoose, -10, 33
+Elixir of the Mongoose, -10, 62
+Elixir of the Mongoose, -9, -1
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 30
+Elixir of the Mongoose, -9, 31
+Elixir of the Mongoose, -9, 32
+Elixir of the Mongoose, -9, 33
+Elixir of the Mongoose, -9, 62
+Elixir of the Mongoose, -8, -1
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 0
+Elixir of the Mongoose, -8, 31
+Elixir of the Mongoose, -8, 32
+Elixir of the Mongoose, -8, 33
+Elixir of the Mongoose, -8, 34
+Elixir of the Mongoose, -8, 63
+Elixir of the Mongoose, -4, -1
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 35
+Elixir of the Mongoose, -4, 36
+Elixir of the Mongoose, -4, 37
+Elixir of the Mongoose, -4, 38
+Elixir of the Mongoose, -4, 67
+Elixir of the Mongoose, -3, -1
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 0
+Elixir of the Mongoose, -3, 36
+Elixir of the Mongoose, -3, 37
+Elixir of the Mongoose, -3, 38
+Elixir of the Mongoose, -3, 39
+Elixir of the Mongoose, -3, 68
+Elixir of the Mongoose, 1, -1
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 39
+Elixir of the Mongoose, 1, 40
+Elixir of the Mongoose, 1, 41
+Elixir of the Mongoose, 1, 42
+Elixir of the Mongoose, 1, 71
+Elixir of the Mongoose, 2, -1
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 39
+Elixir of the Mongoose, 2, 40
+Elixir of the Mongoose, 2, 41
+Elixir of the Mongoose, 2, 42
+Elixir of the Mongoose, 2, 71
+Elixir of the Mongoose, 3, -1
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 0
+Elixir of the Mongoose, 3, 39
+Elixir of the Mongoose, 3, 40
+Elixir of the Mongoose, 3, 41
+Elixir of the Mongoose, 3, 42
+Elixir of the Mongoose, 3, 71
+-------- day 10 --------
++5 Dexterity Vest, -11, -1
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 28
++5 Dexterity Vest, -11, 29
++5 Dexterity Vest, -11, 30
++5 Dexterity Vest, -11, 31
++5 Dexterity Vest, -11, 60
++5 Dexterity Vest, -10, -1
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 28
++5 Dexterity Vest, -10, 29
++5 Dexterity Vest, -10, 30
++5 Dexterity Vest, -10, 31
++5 Dexterity Vest, -10, 60
++5 Dexterity Vest, -9, -1
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 0
++5 Dexterity Vest, -9, 29
++5 Dexterity Vest, -9, 30
++5 Dexterity Vest, -9, 31
++5 Dexterity Vest, -9, 32
++5 Dexterity Vest, -9, 61
++5 Dexterity Vest, -5, -1
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 33
++5 Dexterity Vest, -5, 34
++5 Dexterity Vest, -5, 35
++5 Dexterity Vest, -5, 36
++5 Dexterity Vest, -5, 65
++5 Dexterity Vest, -4, -1
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 0
++5 Dexterity Vest, -4, 34
++5 Dexterity Vest, -4, 35
++5 Dexterity Vest, -4, 36
++5 Dexterity Vest, -4, 37
++5 Dexterity Vest, -4, 66
++5 Dexterity Vest, 0, -1
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 38
++5 Dexterity Vest, 0, 39
++5 Dexterity Vest, 0, 40
++5 Dexterity Vest, 0, 41
++5 Dexterity Vest, 0, 70
++5 Dexterity Vest, 1, -1
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 38
++5 Dexterity Vest, 1, 39
++5 Dexterity Vest, 1, 40
++5 Dexterity Vest, 1, 41
++5 Dexterity Vest, 1, 70
++5 Dexterity Vest, 2, -1
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 0
++5 Dexterity Vest, 2, 38
++5 Dexterity Vest, 2, 39
++5 Dexterity Vest, 2, 40
++5 Dexterity Vest, 2, 41
++5 Dexterity Vest, 2, 70
+Aged Brie, -11, 19
+Aged Brie, -11, 20
+Aged Brie, -11, 21
+Aged Brie, -11, 22
+Aged Brie, -11, 50
+Aged Brie, -11, 50
+Aged Brie, -11, 50
+Aged Brie, -11, 51
+Aged Brie, -11, 80
+Aged Brie, -10, 19
+Aged Brie, -10, 20
+Aged Brie, -10, 21
+Aged Brie, -10, 22
+Aged Brie, -10, 50
+Aged Brie, -10, 50
+Aged Brie, -10, 50
+Aged Brie, -10, 51
+Aged Brie, -10, 80
+Aged Brie, -9, 18
+Aged Brie, -9, 19
+Aged Brie, -9, 20
+Aged Brie, -9, 21
+Aged Brie, -9, 50
+Aged Brie, -9, 50
+Aged Brie, -9, 50
+Aged Brie, -9, 51
+Aged Brie, -9, 80
+Aged Brie, -5, 14
+Aged Brie, -5, 15
+Aged Brie, -5, 16
+Aged Brie, -5, 17
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 51
+Aged Brie, -5, 80
+Aged Brie, -4, 13
+Aged Brie, -4, 14
+Aged Brie, -4, 15
+Aged Brie, -4, 16
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 50
+Aged Brie, -4, 51
+Aged Brie, -4, 80
+Aged Brie, 0, 9
+Aged Brie, 0, 10
+Aged Brie, 0, 11
+Aged Brie, 0, 12
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 51
+Aged Brie, 0, 80
+Aged Brie, 1, 9
+Aged Brie, 1, 10
+Aged Brie, 1, 11
+Aged Brie, 1, 12
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 51
+Aged Brie, 1, 80
+Aged Brie, 2, 9
+Aged Brie, 2, 10
+Aged Brie, 2, 11
+Aged Brie, 2, 12
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 50
+Aged Brie, 2, 51
+Aged Brie, 2, 80
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -9, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, -4, 0
+Backstage passes to a TAFKAL80ETC concert, 0, 24
+Backstage passes to a TAFKAL80ETC concert, 0, 25
+Backstage passes to a TAFKAL80ETC concert, 0, 26
+Backstage passes to a TAFKAL80ETC concert, 0, 27
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 51
+Backstage passes to a TAFKAL80ETC concert, 0, 80
+Backstage passes to a TAFKAL80ETC concert, 1, 22
+Backstage passes to a TAFKAL80ETC concert, 1, 23
+Backstage passes to a TAFKAL80ETC concert, 1, 24
+Backstage passes to a TAFKAL80ETC concert, 1, 25
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 51
+Backstage passes to a TAFKAL80ETC concert, 1, 80
+Backstage passes to a TAFKAL80ETC concert, 2, 20
+Backstage passes to a TAFKAL80ETC concert, 2, 21
+Backstage passes to a TAFKAL80ETC concert, 2, 22
+Backstage passes to a TAFKAL80ETC concert, 2, 23
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 50
+Backstage passes to a TAFKAL80ETC concert, 2, 51
+Backstage passes to a TAFKAL80ETC concert, 2, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -11, -1
+Sulfuras, -11, 0
+Sulfuras, -11, 0
+Sulfuras, -11, 0
+Sulfuras, -11, 28
+Sulfuras, -11, 29
+Sulfuras, -11, 30
+Sulfuras, -11, 31
+Sulfuras, -11, 60
+Sulfuras, -10, -1
+Sulfuras, -10, 0
+Sulfuras, -10, 0
+Sulfuras, -10, 0
+Sulfuras, -10, 28
+Sulfuras, -10, 29
+Sulfuras, -10, 30
+Sulfuras, -10, 31
+Sulfuras, -10, 60
+Sulfuras, -9, -1
+Sulfuras, -9, 0
+Sulfuras, -9, 0
+Sulfuras, -9, 0
+Sulfuras, -9, 29
+Sulfuras, -9, 30
+Sulfuras, -9, 31
+Sulfuras, -9, 32
+Sulfuras, -9, 61
+Sulfuras, -5, -1
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 33
+Sulfuras, -5, 34
+Sulfuras, -5, 35
+Sulfuras, -5, 36
+Sulfuras, -5, 65
+Sulfuras, -4, -1
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 0
+Sulfuras, -4, 34
+Sulfuras, -4, 35
+Sulfuras, -4, 36
+Sulfuras, -4, 37
+Sulfuras, -4, 66
+Sulfuras, 0, -1
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 38
+Sulfuras, 0, 39
+Sulfuras, 0, 40
+Sulfuras, 0, 41
+Sulfuras, 0, 70
+Sulfuras, 1, -1
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 38
+Sulfuras, 1, 39
+Sulfuras, 1, 40
+Sulfuras, 1, 41
+Sulfuras, 1, 70
+Sulfuras, 2, -1
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 0
+Sulfuras, 2, 38
+Sulfuras, 2, 39
+Sulfuras, 2, 40
+Sulfuras, 2, 41
+Sulfuras, 2, 70
+Conjured Mana Cake, -11, -1
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 8
+Conjured Mana Cake, -11, 9
+Conjured Mana Cake, -11, 10
+Conjured Mana Cake, -11, 11
+Conjured Mana Cake, -11, 40
+Conjured Mana Cake, -10, -1
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 8
+Conjured Mana Cake, -10, 9
+Conjured Mana Cake, -10, 10
+Conjured Mana Cake, -10, 11
+Conjured Mana Cake, -10, 40
+Conjured Mana Cake, -9, -1
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 0
+Conjured Mana Cake, -9, 10
+Conjured Mana Cake, -9, 11
+Conjured Mana Cake, -9, 12
+Conjured Mana Cake, -9, 13
+Conjured Mana Cake, -9, 42
+Conjured Mana Cake, -5, -1
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 18
+Conjured Mana Cake, -5, 19
+Conjured Mana Cake, -5, 20
+Conjured Mana Cake, -5, 21
+Conjured Mana Cake, -5, 50
+Conjured Mana Cake, -4, -1
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 0
+Conjured Mana Cake, -4, 20
+Conjured Mana Cake, -4, 21
+Conjured Mana Cake, -4, 22
+Conjured Mana Cake, -4, 23
+Conjured Mana Cake, -4, 52
+Conjured Mana Cake, 0, -1
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 28
+Conjured Mana Cake, 0, 29
+Conjured Mana Cake, 0, 30
+Conjured Mana Cake, 0, 31
+Conjured Mana Cake, 0, 60
+Conjured Mana Cake, 1, -1
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 28
+Conjured Mana Cake, 1, 29
+Conjured Mana Cake, 1, 30
+Conjured Mana Cake, 1, 31
+Conjured Mana Cake, 1, 60
+Conjured Mana Cake, 2, -1
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 0
+Conjured Mana Cake, 2, 28
+Conjured Mana Cake, 2, 29
+Conjured Mana Cake, 2, 30
+Conjured Mana Cake, 2, 31
+Conjured Mana Cake, 2, 60
+Elixir of the Mongoose, -11, -1
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 28
+Elixir of the Mongoose, -11, 29
+Elixir of the Mongoose, -11, 30
+Elixir of the Mongoose, -11, 31
+Elixir of the Mongoose, -11, 60
+Elixir of the Mongoose, -10, -1
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 28
+Elixir of the Mongoose, -10, 29
+Elixir of the Mongoose, -10, 30
+Elixir of the Mongoose, -10, 31
+Elixir of the Mongoose, -10, 60
+Elixir of the Mongoose, -9, -1
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 0
+Elixir of the Mongoose, -9, 29
+Elixir of the Mongoose, -9, 30
+Elixir of the Mongoose, -9, 31
+Elixir of the Mongoose, -9, 32
+Elixir of the Mongoose, -9, 61
+Elixir of the Mongoose, -5, -1
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 33
+Elixir of the Mongoose, -5, 34
+Elixir of the Mongoose, -5, 35
+Elixir of the Mongoose, -5, 36
+Elixir of the Mongoose, -5, 65
+Elixir of the Mongoose, -4, -1
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 0
+Elixir of the Mongoose, -4, 34
+Elixir of the Mongoose, -4, 35
+Elixir of the Mongoose, -4, 36
+Elixir of the Mongoose, -4, 37
+Elixir of the Mongoose, -4, 66
+Elixir of the Mongoose, 0, -1
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 38
+Elixir of the Mongoose, 0, 39
+Elixir of the Mongoose, 0, 40
+Elixir of the Mongoose, 0, 41
+Elixir of the Mongoose, 0, 70
+Elixir of the Mongoose, 1, -1
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 38
+Elixir of the Mongoose, 1, 39
+Elixir of the Mongoose, 1, 40
+Elixir of the Mongoose, 1, 41
+Elixir of the Mongoose, 1, 70
+Elixir of the Mongoose, 2, -1
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 0
+Elixir of the Mongoose, 2, 38
+Elixir of the Mongoose, 2, 39
+Elixir of the Mongoose, 2, 40
+Elixir of the Mongoose, 2, 41
+Elixir of the Mongoose, 2, 70
+-------- day 11 --------
++5 Dexterity Vest, -12, -1
++5 Dexterity Vest, -12, 0
++5 Dexterity Vest, -12, 0
++5 Dexterity Vest, -12, 0
++5 Dexterity Vest, -12, 26
++5 Dexterity Vest, -12, 27
++5 Dexterity Vest, -12, 28
++5 Dexterity Vest, -12, 29
++5 Dexterity Vest, -12, 58
++5 Dexterity Vest, -11, -1
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 26
++5 Dexterity Vest, -11, 27
++5 Dexterity Vest, -11, 28
++5 Dexterity Vest, -11, 29
++5 Dexterity Vest, -11, 58
++5 Dexterity Vest, -10, -1
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 0
++5 Dexterity Vest, -10, 27
++5 Dexterity Vest, -10, 28
++5 Dexterity Vest, -10, 29
++5 Dexterity Vest, -10, 30
++5 Dexterity Vest, -10, 59
++5 Dexterity Vest, -6, -1
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 31
++5 Dexterity Vest, -6, 32
++5 Dexterity Vest, -6, 33
++5 Dexterity Vest, -6, 34
++5 Dexterity Vest, -6, 63
++5 Dexterity Vest, -5, -1
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 0
++5 Dexterity Vest, -5, 32
++5 Dexterity Vest, -5, 33
++5 Dexterity Vest, -5, 34
++5 Dexterity Vest, -5, 35
++5 Dexterity Vest, -5, 64
++5 Dexterity Vest, -1, -1
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 36
++5 Dexterity Vest, -1, 37
++5 Dexterity Vest, -1, 38
++5 Dexterity Vest, -1, 39
++5 Dexterity Vest, -1, 68
++5 Dexterity Vest, 0, -1
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 37
++5 Dexterity Vest, 0, 38
++5 Dexterity Vest, 0, 39
++5 Dexterity Vest, 0, 40
++5 Dexterity Vest, 0, 69
++5 Dexterity Vest, 1, -1
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 0
++5 Dexterity Vest, 1, 37
++5 Dexterity Vest, 1, 38
++5 Dexterity Vest, 1, 39
++5 Dexterity Vest, 1, 40
++5 Dexterity Vest, 1, 69
+Aged Brie, -12, 21
+Aged Brie, -12, 22
+Aged Brie, -12, 23
+Aged Brie, -12, 24
+Aged Brie, -12, 50
+Aged Brie, -12, 50
+Aged Brie, -12, 50
+Aged Brie, -12, 51
+Aged Brie, -12, 80
+Aged Brie, -11, 21
+Aged Brie, -11, 22
+Aged Brie, -11, 23
+Aged Brie, -11, 24
+Aged Brie, -11, 50
+Aged Brie, -11, 50
+Aged Brie, -11, 50
+Aged Brie, -11, 51
+Aged Brie, -11, 80
+Aged Brie, -10, 20
+Aged Brie, -10, 21
+Aged Brie, -10, 22
+Aged Brie, -10, 23
+Aged Brie, -10, 50
+Aged Brie, -10, 50
+Aged Brie, -10, 50
+Aged Brie, -10, 51
+Aged Brie, -10, 80
+Aged Brie, -6, 16
+Aged Brie, -6, 17
+Aged Brie, -6, 18
+Aged Brie, -6, 19
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 51
+Aged Brie, -6, 80
+Aged Brie, -5, 15
+Aged Brie, -5, 16
+Aged Brie, -5, 17
+Aged Brie, -5, 18
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 50
+Aged Brie, -5, 51
+Aged Brie, -5, 80
+Aged Brie, -1, 11
+Aged Brie, -1, 12
+Aged Brie, -1, 13
+Aged Brie, -1, 14
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 51
+Aged Brie, -1, 80
+Aged Brie, 0, 10
+Aged Brie, 0, 11
+Aged Brie, 0, 12
+Aged Brie, 0, 13
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 51
+Aged Brie, 0, 80
+Aged Brie, 1, 10
+Aged Brie, 1, 11
+Aged Brie, 1, 12
+Aged Brie, 1, 13
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 50
+Aged Brie, 1, 51
+Aged Brie, 1, 80
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -10, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -5, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, 0, 25
+Backstage passes to a TAFKAL80ETC concert, 0, 26
+Backstage passes to a TAFKAL80ETC concert, 0, 27
+Backstage passes to a TAFKAL80ETC concert, 0, 28
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 51
+Backstage passes to a TAFKAL80ETC concert, 0, 80
+Backstage passes to a TAFKAL80ETC concert, 1, 23
+Backstage passes to a TAFKAL80ETC concert, 1, 24
+Backstage passes to a TAFKAL80ETC concert, 1, 25
+Backstage passes to a TAFKAL80ETC concert, 1, 26
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 50
+Backstage passes to a TAFKAL80ETC concert, 1, 51
+Backstage passes to a TAFKAL80ETC concert, 1, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -12, -1
+Sulfuras, -12, 0
+Sulfuras, -12, 0
+Sulfuras, -12, 0
+Sulfuras, -12, 26
+Sulfuras, -12, 27
+Sulfuras, -12, 28
+Sulfuras, -12, 29
+Sulfuras, -12, 58
+Sulfuras, -11, -1
+Sulfuras, -11, 0
+Sulfuras, -11, 0
+Sulfuras, -11, 0
+Sulfuras, -11, 26
+Sulfuras, -11, 27
+Sulfuras, -11, 28
+Sulfuras, -11, 29
+Sulfuras, -11, 58
+Sulfuras, -10, -1
+Sulfuras, -10, 0
+Sulfuras, -10, 0
+Sulfuras, -10, 0
+Sulfuras, -10, 27
+Sulfuras, -10, 28
+Sulfuras, -10, 29
+Sulfuras, -10, 30
+Sulfuras, -10, 59
+Sulfuras, -6, -1
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 31
+Sulfuras, -6, 32
+Sulfuras, -6, 33
+Sulfuras, -6, 34
+Sulfuras, -6, 63
+Sulfuras, -5, -1
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 0
+Sulfuras, -5, 32
+Sulfuras, -5, 33
+Sulfuras, -5, 34
+Sulfuras, -5, 35
+Sulfuras, -5, 64
+Sulfuras, -1, -1
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 36
+Sulfuras, -1, 37
+Sulfuras, -1, 38
+Sulfuras, -1, 39
+Sulfuras, -1, 68
+Sulfuras, 0, -1
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 37
+Sulfuras, 0, 38
+Sulfuras, 0, 39
+Sulfuras, 0, 40
+Sulfuras, 0, 69
+Sulfuras, 1, -1
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 0
+Sulfuras, 1, 37
+Sulfuras, 1, 38
+Sulfuras, 1, 39
+Sulfuras, 1, 40
+Sulfuras, 1, 69
+Conjured Mana Cake, -12, -1
+Conjured Mana Cake, -12, 0
+Conjured Mana Cake, -12, 0
+Conjured Mana Cake, -12, 0
+Conjured Mana Cake, -12, 4
+Conjured Mana Cake, -12, 5
+Conjured Mana Cake, -12, 6
+Conjured Mana Cake, -12, 7
+Conjured Mana Cake, -12, 36
+Conjured Mana Cake, -11, -1
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 4
+Conjured Mana Cake, -11, 5
+Conjured Mana Cake, -11, 6
+Conjured Mana Cake, -11, 7
+Conjured Mana Cake, -11, 36
+Conjured Mana Cake, -10, -1
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 0
+Conjured Mana Cake, -10, 6
+Conjured Mana Cake, -10, 7
+Conjured Mana Cake, -10, 8
+Conjured Mana Cake, -10, 9
+Conjured Mana Cake, -10, 38
+Conjured Mana Cake, -6, -1
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 14
+Conjured Mana Cake, -6, 15
+Conjured Mana Cake, -6, 16
+Conjured Mana Cake, -6, 17
+Conjured Mana Cake, -6, 46
+Conjured Mana Cake, -5, -1
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 0
+Conjured Mana Cake, -5, 16
+Conjured Mana Cake, -5, 17
+Conjured Mana Cake, -5, 18
+Conjured Mana Cake, -5, 19
+Conjured Mana Cake, -5, 48
+Conjured Mana Cake, -1, -1
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 24
+Conjured Mana Cake, -1, 25
+Conjured Mana Cake, -1, 26
+Conjured Mana Cake, -1, 27
+Conjured Mana Cake, -1, 56
+Conjured Mana Cake, 0, -1
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 26
+Conjured Mana Cake, 0, 27
+Conjured Mana Cake, 0, 28
+Conjured Mana Cake, 0, 29
+Conjured Mana Cake, 0, 58
+Conjured Mana Cake, 1, -1
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 0
+Conjured Mana Cake, 1, 26
+Conjured Mana Cake, 1, 27
+Conjured Mana Cake, 1, 28
+Conjured Mana Cake, 1, 29
+Conjured Mana Cake, 1, 58
+Elixir of the Mongoose, -12, -1
+Elixir of the Mongoose, -12, 0
+Elixir of the Mongoose, -12, 0
+Elixir of the Mongoose, -12, 0
+Elixir of the Mongoose, -12, 26
+Elixir of the Mongoose, -12, 27
+Elixir of the Mongoose, -12, 28
+Elixir of the Mongoose, -12, 29
+Elixir of the Mongoose, -12, 58
+Elixir of the Mongoose, -11, -1
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 26
+Elixir of the Mongoose, -11, 27
+Elixir of the Mongoose, -11, 28
+Elixir of the Mongoose, -11, 29
+Elixir of the Mongoose, -11, 58
+Elixir of the Mongoose, -10, -1
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 0
+Elixir of the Mongoose, -10, 27
+Elixir of the Mongoose, -10, 28
+Elixir of the Mongoose, -10, 29
+Elixir of the Mongoose, -10, 30
+Elixir of the Mongoose, -10, 59
+Elixir of the Mongoose, -6, -1
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 31
+Elixir of the Mongoose, -6, 32
+Elixir of the Mongoose, -6, 33
+Elixir of the Mongoose, -6, 34
+Elixir of the Mongoose, -6, 63
+Elixir of the Mongoose, -5, -1
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 0
+Elixir of the Mongoose, -5, 32
+Elixir of the Mongoose, -5, 33
+Elixir of the Mongoose, -5, 34
+Elixir of the Mongoose, -5, 35
+Elixir of the Mongoose, -5, 64
+Elixir of the Mongoose, -1, -1
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 36
+Elixir of the Mongoose, -1, 37
+Elixir of the Mongoose, -1, 38
+Elixir of the Mongoose, -1, 39
+Elixir of the Mongoose, -1, 68
+Elixir of the Mongoose, 0, -1
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 37
+Elixir of the Mongoose, 0, 38
+Elixir of the Mongoose, 0, 39
+Elixir of the Mongoose, 0, 40
+Elixir of the Mongoose, 0, 69
+Elixir of the Mongoose, 1, -1
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 0
+Elixir of the Mongoose, 1, 37
+Elixir of the Mongoose, 1, 38
+Elixir of the Mongoose, 1, 39
+Elixir of the Mongoose, 1, 40
+Elixir of the Mongoose, 1, 69
+-------- day 12 --------
++5 Dexterity Vest, -13, -1
++5 Dexterity Vest, -13, 0
++5 Dexterity Vest, -13, 0
++5 Dexterity Vest, -13, 0
++5 Dexterity Vest, -13, 24
++5 Dexterity Vest, -13, 25
++5 Dexterity Vest, -13, 26
++5 Dexterity Vest, -13, 27
++5 Dexterity Vest, -13, 56
++5 Dexterity Vest, -12, -1
++5 Dexterity Vest, -12, 0
++5 Dexterity Vest, -12, 0
++5 Dexterity Vest, -12, 0
++5 Dexterity Vest, -12, 24
++5 Dexterity Vest, -12, 25
++5 Dexterity Vest, -12, 26
++5 Dexterity Vest, -12, 27
++5 Dexterity Vest, -12, 56
++5 Dexterity Vest, -11, -1
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 0
++5 Dexterity Vest, -11, 25
++5 Dexterity Vest, -11, 26
++5 Dexterity Vest, -11, 27
++5 Dexterity Vest, -11, 28
++5 Dexterity Vest, -11, 57
++5 Dexterity Vest, -7, -1
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 0
++5 Dexterity Vest, -7, 29
++5 Dexterity Vest, -7, 30
++5 Dexterity Vest, -7, 31
++5 Dexterity Vest, -7, 32
++5 Dexterity Vest, -7, 61
++5 Dexterity Vest, -6, -1
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 0
++5 Dexterity Vest, -6, 30
++5 Dexterity Vest, -6, 31
++5 Dexterity Vest, -6, 32
++5 Dexterity Vest, -6, 33
++5 Dexterity Vest, -6, 62
++5 Dexterity Vest, -2, -1
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 0
++5 Dexterity Vest, -2, 34
++5 Dexterity Vest, -2, 35
++5 Dexterity Vest, -2, 36
++5 Dexterity Vest, -2, 37
++5 Dexterity Vest, -2, 66
++5 Dexterity Vest, -1, -1
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 0
++5 Dexterity Vest, -1, 35
++5 Dexterity Vest, -1, 36
++5 Dexterity Vest, -1, 37
++5 Dexterity Vest, -1, 38
++5 Dexterity Vest, -1, 67
++5 Dexterity Vest, 0, -1
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 0
++5 Dexterity Vest, 0, 36
++5 Dexterity Vest, 0, 37
++5 Dexterity Vest, 0, 38
++5 Dexterity Vest, 0, 39
++5 Dexterity Vest, 0, 68
+Aged Brie, -13, 23
+Aged Brie, -13, 24
+Aged Brie, -13, 25
+Aged Brie, -13, 26
+Aged Brie, -13, 50
+Aged Brie, -13, 50
+Aged Brie, -13, 50
+Aged Brie, -13, 51
+Aged Brie, -13, 80
+Aged Brie, -12, 23
+Aged Brie, -12, 24
+Aged Brie, -12, 25
+Aged Brie, -12, 26
+Aged Brie, -12, 50
+Aged Brie, -12, 50
+Aged Brie, -12, 50
+Aged Brie, -12, 51
+Aged Brie, -12, 80
+Aged Brie, -11, 22
+Aged Brie, -11, 23
+Aged Brie, -11, 24
+Aged Brie, -11, 25
+Aged Brie, -11, 50
+Aged Brie, -11, 50
+Aged Brie, -11, 50
+Aged Brie, -11, 51
+Aged Brie, -11, 80
+Aged Brie, -7, 18
+Aged Brie, -7, 19
+Aged Brie, -7, 20
+Aged Brie, -7, 21
+Aged Brie, -7, 50
+Aged Brie, -7, 50
+Aged Brie, -7, 50
+Aged Brie, -7, 51
+Aged Brie, -7, 80
+Aged Brie, -6, 17
+Aged Brie, -6, 18
+Aged Brie, -6, 19
+Aged Brie, -6, 20
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 50
+Aged Brie, -6, 51
+Aged Brie, -6, 80
+Aged Brie, -2, 13
+Aged Brie, -2, 14
+Aged Brie, -2, 15
+Aged Brie, -2, 16
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 50
+Aged Brie, -2, 51
+Aged Brie, -2, 80
+Aged Brie, -1, 12
+Aged Brie, -1, 13
+Aged Brie, -1, 14
+Aged Brie, -1, 15
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 50
+Aged Brie, -1, 51
+Aged Brie, -1, 80
+Aged Brie, 0, 11
+Aged Brie, 0, 12
+Aged Brie, 0, 13
+Aged Brie, 0, 14
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 50
+Aged Brie, 0, 51
+Aged Brie, 0, 80
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -13, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -12, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -11, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -7, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -6, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -2, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, -1, 0
+Backstage passes to a TAFKAL80ETC concert, 0, 26
+Backstage passes to a TAFKAL80ETC concert, 0, 27
+Backstage passes to a TAFKAL80ETC concert, 0, 28
+Backstage passes to a TAFKAL80ETC concert, 0, 29
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 50
+Backstage passes to a TAFKAL80ETC concert, 0, 51
+Backstage passes to a TAFKAL80ETC concert, 0, 80
+Sulfuras, Hand of Ragnaros, -1, -1
+Sulfuras, Hand of Ragnaros, -1, 0
+Sulfuras, Hand of Ragnaros, -1, 1
+Sulfuras, Hand of Ragnaros, -1, 2
+Sulfuras, Hand of Ragnaros, -1, 48
+Sulfuras, Hand of Ragnaros, -1, 49
+Sulfuras, Hand of Ragnaros, -1, 50
+Sulfuras, Hand of Ragnaros, -1, 51
+Sulfuras, Hand of Ragnaros, -1, 80
+Sulfuras, Hand of Ragnaros, 0, -1
+Sulfuras, Hand of Ragnaros, 0, 0
+Sulfuras, Hand of Ragnaros, 0, 1
+Sulfuras, Hand of Ragnaros, 0, 2
+Sulfuras, Hand of Ragnaros, 0, 48
+Sulfuras, Hand of Ragnaros, 0, 49
+Sulfuras, Hand of Ragnaros, 0, 50
+Sulfuras, Hand of Ragnaros, 0, 51
+Sulfuras, Hand of Ragnaros, 0, 80
+Sulfuras, Hand of Ragnaros, 1, -1
+Sulfuras, Hand of Ragnaros, 1, 0
+Sulfuras, Hand of Ragnaros, 1, 1
+Sulfuras, Hand of Ragnaros, 1, 2
+Sulfuras, Hand of Ragnaros, 1, 48
+Sulfuras, Hand of Ragnaros, 1, 49
+Sulfuras, Hand of Ragnaros, 1, 50
+Sulfuras, Hand of Ragnaros, 1, 51
+Sulfuras, Hand of Ragnaros, 1, 80
+Sulfuras, Hand of Ragnaros, 5, -1
+Sulfuras, Hand of Ragnaros, 5, 0
+Sulfuras, Hand of Ragnaros, 5, 1
+Sulfuras, Hand of Ragnaros, 5, 2
+Sulfuras, Hand of Ragnaros, 5, 48
+Sulfuras, Hand of Ragnaros, 5, 49
+Sulfuras, Hand of Ragnaros, 5, 50
+Sulfuras, Hand of Ragnaros, 5, 51
+Sulfuras, Hand of Ragnaros, 5, 80
+Sulfuras, Hand of Ragnaros, 6, -1
+Sulfuras, Hand of Ragnaros, 6, 0
+Sulfuras, Hand of Ragnaros, 6, 1
+Sulfuras, Hand of Ragnaros, 6, 2
+Sulfuras, Hand of Ragnaros, 6, 48
+Sulfuras, Hand of Ragnaros, 6, 49
+Sulfuras, Hand of Ragnaros, 6, 50
+Sulfuras, Hand of Ragnaros, 6, 51
+Sulfuras, Hand of Ragnaros, 6, 80
+Sulfuras, Hand of Ragnaros, 10, -1
+Sulfuras, Hand of Ragnaros, 10, 0
+Sulfuras, Hand of Ragnaros, 10, 1
+Sulfuras, Hand of Ragnaros, 10, 2
+Sulfuras, Hand of Ragnaros, 10, 48
+Sulfuras, Hand of Ragnaros, 10, 49
+Sulfuras, Hand of Ragnaros, 10, 50
+Sulfuras, Hand of Ragnaros, 10, 51
+Sulfuras, Hand of Ragnaros, 10, 80
+Sulfuras, Hand of Ragnaros, 11, -1
+Sulfuras, Hand of Ragnaros, 11, 0
+Sulfuras, Hand of Ragnaros, 11, 1
+Sulfuras, Hand of Ragnaros, 11, 2
+Sulfuras, Hand of Ragnaros, 11, 48
+Sulfuras, Hand of Ragnaros, 11, 49
+Sulfuras, Hand of Ragnaros, 11, 50
+Sulfuras, Hand of Ragnaros, 11, 51
+Sulfuras, Hand of Ragnaros, 11, 80
+Sulfuras, Hand of Ragnaros, 12, -1
+Sulfuras, Hand of Ragnaros, 12, 0
+Sulfuras, Hand of Ragnaros, 12, 1
+Sulfuras, Hand of Ragnaros, 12, 2
+Sulfuras, Hand of Ragnaros, 12, 48
+Sulfuras, Hand of Ragnaros, 12, 49
+Sulfuras, Hand of Ragnaros, 12, 50
+Sulfuras, Hand of Ragnaros, 12, 51
+Sulfuras, Hand of Ragnaros, 12, 80
+Sulfuras, -13, -1
+Sulfuras, -13, 0
+Sulfuras, -13, 0
+Sulfuras, -13, 0
+Sulfuras, -13, 24
+Sulfuras, -13, 25
+Sulfuras, -13, 26
+Sulfuras, -13, 27
+Sulfuras, -13, 56
+Sulfuras, -12, -1
+Sulfuras, -12, 0
+Sulfuras, -12, 0
+Sulfuras, -12, 0
+Sulfuras, -12, 24
+Sulfuras, -12, 25
+Sulfuras, -12, 26
+Sulfuras, -12, 27
+Sulfuras, -12, 56
+Sulfuras, -11, -1
+Sulfuras, -11, 0
+Sulfuras, -11, 0
+Sulfuras, -11, 0
+Sulfuras, -11, 25
+Sulfuras, -11, 26
+Sulfuras, -11, 27
+Sulfuras, -11, 28
+Sulfuras, -11, 57
+Sulfuras, -7, -1
+Sulfuras, -7, 0
+Sulfuras, -7, 0
+Sulfuras, -7, 0
+Sulfuras, -7, 29
+Sulfuras, -7, 30
+Sulfuras, -7, 31
+Sulfuras, -7, 32
+Sulfuras, -7, 61
+Sulfuras, -6, -1
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 0
+Sulfuras, -6, 30
+Sulfuras, -6, 31
+Sulfuras, -6, 32
+Sulfuras, -6, 33
+Sulfuras, -6, 62
+Sulfuras, -2, -1
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 0
+Sulfuras, -2, 34
+Sulfuras, -2, 35
+Sulfuras, -2, 36
+Sulfuras, -2, 37
+Sulfuras, -2, 66
+Sulfuras, -1, -1
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 0
+Sulfuras, -1, 35
+Sulfuras, -1, 36
+Sulfuras, -1, 37
+Sulfuras, -1, 38
+Sulfuras, -1, 67
+Sulfuras, 0, -1
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 0
+Sulfuras, 0, 36
+Sulfuras, 0, 37
+Sulfuras, 0, 38
+Sulfuras, 0, 39
+Sulfuras, 0, 68
+Conjured Mana Cake, -13, -1
+Conjured Mana Cake, -13, 0
+Conjured Mana Cake, -13, 0
+Conjured Mana Cake, -13, 0
+Conjured Mana Cake, -13, 0
+Conjured Mana Cake, -13, 1
+Conjured Mana Cake, -13, 2
+Conjured Mana Cake, -13, 3
+Conjured Mana Cake, -13, 32
+Conjured Mana Cake, -12, -1
+Conjured Mana Cake, -12, 0
+Conjured Mana Cake, -12, 0
+Conjured Mana Cake, -12, 0
+Conjured Mana Cake, -12, 0
+Conjured Mana Cake, -12, 1
+Conjured Mana Cake, -12, 2
+Conjured Mana Cake, -12, 3
+Conjured Mana Cake, -12, 32
+Conjured Mana Cake, -11, -1
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 0
+Conjured Mana Cake, -11, 2
+Conjured Mana Cake, -11, 3
+Conjured Mana Cake, -11, 4
+Conjured Mana Cake, -11, 5
+Conjured Mana Cake, -11, 34
+Conjured Mana Cake, -7, -1
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 0
+Conjured Mana Cake, -7, 10
+Conjured Mana Cake, -7, 11
+Conjured Mana Cake, -7, 12
+Conjured Mana Cake, -7, 13
+Conjured Mana Cake, -7, 42
+Conjured Mana Cake, -6, -1
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 0
+Conjured Mana Cake, -6, 12
+Conjured Mana Cake, -6, 13
+Conjured Mana Cake, -6, 14
+Conjured Mana Cake, -6, 15
+Conjured Mana Cake, -6, 44
+Conjured Mana Cake, -2, -1
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 0
+Conjured Mana Cake, -2, 20
+Conjured Mana Cake, -2, 21
+Conjured Mana Cake, -2, 22
+Conjured Mana Cake, -2, 23
+Conjured Mana Cake, -2, 52
+Conjured Mana Cake, -1, -1
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 0
+Conjured Mana Cake, -1, 22
+Conjured Mana Cake, -1, 23
+Conjured Mana Cake, -1, 24
+Conjured Mana Cake, -1, 25
+Conjured Mana Cake, -1, 54
+Conjured Mana Cake, 0, -1
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 0
+Conjured Mana Cake, 0, 24
+Conjured Mana Cake, 0, 25
+Conjured Mana Cake, 0, 26
+Conjured Mana Cake, 0, 27
+Conjured Mana Cake, 0, 56
+Elixir of the Mongoose, -13, -1
+Elixir of the Mongoose, -13, 0
+Elixir of the Mongoose, -13, 0
+Elixir of the Mongoose, -13, 0
+Elixir of the Mongoose, -13, 24
+Elixir of the Mongoose, -13, 25
+Elixir of the Mongoose, -13, 26
+Elixir of the Mongoose, -13, 27
+Elixir of the Mongoose, -13, 56
+Elixir of the Mongoose, -12, -1
+Elixir of the Mongoose, -12, 0
+Elixir of the Mongoose, -12, 0
+Elixir of the Mongoose, -12, 0
+Elixir of the Mongoose, -12, 24
+Elixir of the Mongoose, -12, 25
+Elixir of the Mongoose, -12, 26
+Elixir of the Mongoose, -12, 27
+Elixir of the Mongoose, -12, 56
+Elixir of the Mongoose, -11, -1
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 0
+Elixir of the Mongoose, -11, 25
+Elixir of the Mongoose, -11, 26
+Elixir of the Mongoose, -11, 27
+Elixir of the Mongoose, -11, 28
+Elixir of the Mongoose, -11, 57
+Elixir of the Mongoose, -7, -1
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 0
+Elixir of the Mongoose, -7, 29
+Elixir of the Mongoose, -7, 30
+Elixir of the Mongoose, -7, 31
+Elixir of the Mongoose, -7, 32
+Elixir of the Mongoose, -7, 61
+Elixir of the Mongoose, -6, -1
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 0
+Elixir of the Mongoose, -6, 30
+Elixir of the Mongoose, -6, 31
+Elixir of the Mongoose, -6, 32
+Elixir of the Mongoose, -6, 33
+Elixir of the Mongoose, -6, 62
+Elixir of the Mongoose, -2, -1
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 0
+Elixir of the Mongoose, -2, 34
+Elixir of the Mongoose, -2, 35
+Elixir of the Mongoose, -2, 36
+Elixir of the Mongoose, -2, 37
+Elixir of the Mongoose, -2, 66
+Elixir of the Mongoose, -1, -1
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 0
+Elixir of the Mongoose, -1, 35
+Elixir of the Mongoose, -1, 36
+Elixir of the Mongoose, -1, 37
+Elixir of the Mongoose, -1, 38
+Elixir of the Mongoose, -1, 67
+Elixir of the Mongoose, 0, -1
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 0
+Elixir of the Mongoose, 0, 36
+Elixir of the Mongoose, 0, 37
+Elixir of the Mongoose, 0, 38
+Elixir of the Mongoose, 0, 39
+Elixir of the Mongoose, 0, 68
