@@ -149,4 +149,81 @@ class GildedRoseTest {
         assertEquals(50, item.quality);
     }
 
+    @Test
+    void updateQuality_decreasesNormalItemByOneWhenOneDayRemains() {
+        Item item = new Item("foo", 1, 20);
+        GildedRose app = new GildedRose(new Item[] { item });
+
+        app.updateQuality();
+
+        assertEquals(0, item.sellIn);
+        assertEquals(19, item.quality);
+    }
+
+    @Test
+    void updateQuality_increasesAgedBrieByOneWhenOneDayRemains() {
+        Item item = new Item("Aged Brie", 1, 20);
+        GildedRose app = new GildedRose(new Item[] { item });
+
+        app.updateQuality();
+
+        assertEquals(0, item.sellIn);
+        assertEquals(21, item.quality);
+    }
+
+    @Test
+    void updateQuality_capsAgedBrieAtFiftyWhenItExpires() {
+        Item item = new Item("Aged Brie", 0, 49);
+        GildedRose app = new GildedRose(new Item[] { item });
+
+        app.updateQuality();
+
+        assertEquals(-1, item.sellIn);
+        assertEquals(50, item.quality);
+    }
+
+    @Test
+    void updateQuality_doesNotChangeSulfurasWithPositiveSellIn() {
+        Item item = new Item("Sulfuras, Hand of Ragnaros", 5, 80);
+        GildedRose app = new GildedRose(new Item[] { item });
+
+        app.updateQuality();
+
+        assertEquals(5, item.sellIn);
+        assertEquals(80, item.quality);
+    }
+
+    @Test
+    void updateQuality_increasesBackstagePassByTwoWhenSixDaysRemain() {
+        Item item = new Item("Backstage passes to a TAFKAL80ETC concert", 6, 20);
+        GildedRose app = new GildedRose(new Item[] { item });
+
+        app.updateQuality();
+
+        assertEquals(5, item.sellIn);
+        assertEquals(22, item.quality);
+    }
+
+    @Test
+    void updateQuality_capsBackstagePassAtFiftyOnTenDayTier() {
+        Item item = new Item("Backstage passes to a TAFKAL80ETC concert", 10, 49);
+        GildedRose app = new GildedRose(new Item[] { item });
+
+        app.updateQuality();
+
+        assertEquals(9, item.sellIn);
+        assertEquals(50, item.quality);
+    }
+
+    @Test
+    void updateQuality_doesNotIncreaseBackstagePassWhenAlreadyFifty() {
+        Item item = new Item("Backstage passes to a TAFKAL80ETC concert", 5, 50);
+        GildedRose app = new GildedRose(new Item[] { item });
+
+        app.updateQuality();
+
+        assertEquals(4, item.sellIn);
+        assertEquals(50, item.quality);
+    }
+
 }
